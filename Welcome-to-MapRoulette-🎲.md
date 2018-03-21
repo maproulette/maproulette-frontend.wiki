@@ -4,4 +4,4 @@ MapRoulette is a micro-task web tool for OpenStreetMap. It gives you small tasks
 
 This is the third major version of MapRoulette. The website has been completely redesigned and contains a lot of new features compared to the last major release.
 
-/Users/martijnv/Dropbox (Personal)/maproulette-2-3.jpg
+![](https://user-images.githubusercontent.com/120452/37725333-5df8dac4-2cf8-11e8-8495-9a2f2bfb9ac4.jpg)
