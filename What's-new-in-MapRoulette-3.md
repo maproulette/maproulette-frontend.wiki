@@ -1,0 +1,1 @@
+MapRoulette 3 is the third major release of MapRoulette. On this page, we will highlight the most important new features. Even if you have never used MapRoulette before, you will find this page useful to get familiar with the interface.
