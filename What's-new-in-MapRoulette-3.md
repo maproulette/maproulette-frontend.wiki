@@ -28,7 +28,9 @@ MapRoulette will now show you where the Tasks in a Challenge are located when yo
 MapRoulette now gives you more freedom to decide how you want to work in MapRoulette. 
 
 ### Random or Nearby
-The name *MapRoulette* indicates a chance element. Tasks within a Challenge used to be served at random. This meant that you jump around the map as you work on Tasks. Not everyone appreciated this. We received a lot of requests to offer a way to work on Tasks in a specific area. MapRoulette now offers this. After starting a Task, you can decide if you want your next Task to be one nearby or a random one from the same Challenge. MapRoulette will remember your choice.
+The name *MapRoulette* suggests an element of chance. Tasks within a Challenge used to be served completely at random. This meant that you jump around the map as you work on Tasks. Not everyone appreciated this. We received a lot of requests to offer a way to work on Tasks in a specific area. MapRoulette now offers this. After starting a Task, you can decide if you want your next Task to be one nearby or a random one from the same Challenge. MapRoulette will remember your choice.
+
+
 
 To change this setting, look for the Random / Nearby switch in below the Task instruction.
 
