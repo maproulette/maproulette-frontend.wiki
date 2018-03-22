@@ -41,7 +41,9 @@ To track a Task, click the *Track* switch above the Task instruction.
 
 If you like a particular Challenge, MapRoulette now offers an easy way to save it. When you return to MapRoulette, your saved Challenges will always appear at the top of the list.
 
-To save a challenge, click on the ♥️ next to the Challenge title.
+To save a challenge, click on the title to reveal the details, and then click 'Save'. You can 'Unsave' in the same way. 
+
+![](https://user-images.githubusercontent.com/120452/37784115-131cba20-2dc5-11e8-80a3-9033f6ea61c2.png)
 
 ## Working Together
 
