@@ -43,7 +43,7 @@ If you like a particular Challenge, MapRoulette now offers an easy way to save i
 
 To save a challenge, click on the title to reveal the details, and then click 'Save'. You can 'Unsave' in the same way. 
 
-![](https://user-images.githubusercontent.com/120452/37784115-131cba20-2dc5-11e8-80a3-9033f6ea61c2.png)
+<img src="https://user-images.githubusercontent.com/120452/37784115-131cba20-2dc5-11e8-80a3-9033f6ea61c2.png" height=300>
 
 ## Working Together
 
