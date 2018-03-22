@@ -3,6 +3,8 @@ MapRoulette 3 is the third major release of MapRoulette. On this page, we will h
 ## Search
 Better ways to discover Challenges you are interested in has been the single most requested improvement. We have spent a lot of time thinking about this, and listening to your feedback. We think you will really enjoy the new ways MapRoulette offers to discover interesting Challenges for you to work on.
 
+![](https://user-images.githubusercontent.com/120452/37780645-265e7324-2dbd-11e8-9cae-d785f029def2.png)
+
 ### Categories
 Challenge authors can now assign a category to their Challenge, such as Roads, Buildings or Land Use. You can use these categories to quickly narrow down what is interesting to you.
 
@@ -15,8 +17,12 @@ You can use the free text search field to narrow down the list of Challlenges to
 ### Challenge List
 A list of Challenges that match your filter results is now always visible on the left side of the MapRoulette window. It will update in real time as you select filters from the drop down menus, use the free text field, and pan and zoom the map.
 
+![](https://user-images.githubusercontent.com/120452/37780904-b2c2e64c-2dbd-11e8-8305-1e694051359e.gif)
+
 ## Map Display
 MapRoulette will now show you where the Tasks in a Challenge are located when you click on a Challenge in the list. As the Task information loads, MapRoulette will first display a bounding box to give you a rough idea. When the Task locations are loaded, you will see them on the map. If there are many, they will be clustered. Zooming in will then show you individual Tasks. You can click on a Task to work on it.
+
+![](https://user-images.githubusercontent.com/120452/37781738-4bb2eea0-2dbf-11e8-837e-2c5aa09965f0.gif)
 
 ## Working on Tasks
 MapRoulette now gives you more freedom to decide how you want to work in MapRoulette. 
