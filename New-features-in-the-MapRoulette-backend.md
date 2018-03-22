@@ -1,4 +1,6 @@
-The new MapRoulette web site uses the same backend as the previous version, but we implemented a number of enhancements to support the new version's functionality. Here are some highlights
+The new MapRoulette web site uses the same backend as the previous version, but we implemented a number of enhancements to support the new version's functionality. Below are some highlights.
+
+If you are interested in contributing to the backend code, head over to [the separate Github repository](https://github.com/maproulette/maproulette2). Note that this is the repository for the previous version of MapRoulette, because backend and web site used to be a monolithic application. The new version separates frontend and backend code into separate applications. Over time, we will probably remove the frontend code from the `maproulette2` repository and rename it to something more appropriate.
 
 ## Virtual Challenges
 The concept of a Challenge has been expanded to include the idea of a Virtual Challenge. A Virtual Challenge is simply a collection of tasks from one or more Challenges bound by a some bounding box and optionally some filtering parameters. So if you want to work with any tasks in your local city, you can create a Virtual Challenge that encompasses all the tasks within the bounds of your city. 
