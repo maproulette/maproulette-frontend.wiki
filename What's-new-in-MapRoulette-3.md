@@ -30,8 +30,6 @@ MapRoulette now gives you more freedom to decide how you want to work in MapRoul
 ### Random or Nearby
 The name *MapRoulette* suggests an element of chance. Tasks within a Challenge used to be served completely at random. This meant that you jump around the map as you work on Tasks. Not everyone appreciated this. We received a lot of requests to offer a way to work on Tasks in a specific area. MapRoulette now offers this. After starting a Task, you can decide if you want your next Task to be one nearby or a random one from the same Challenge. MapRoulette will remember your choice.
 
-
-
 To change this setting, look for the Random / Nearby switch in below the Task instruction.
 
 ### Tracking Tasks
@@ -57,9 +55,13 @@ To comment on a Task or review previous comments, look for the comment field bel
 
 ### Virtual Challenges
 
+**This feature is not yet enabled on maproulette.org. The final user interface may look different from what is pictured here.**
+
 A new concept in MapRoulette is the Virtual Challenge. This is still very much a work in progress and something we would really like your feedback on. A Virtual Challenge is an impromptu Challenge you can create yourself out of the available Tasks for the area you are interested in. This lets you systematically solve all MapRoulette tasks, regardless of the Challenge, in your area. This can be fun and useful for a Mapping Party!
 
 To create a Virtual Challenge, go to the main Challenge list view by clicking on *Challenges* in the top menu. Next, use the map to zoom in to the area you are interested in. When zoomed in far enough, you will see that individual tasks are loaded and displayed on the map. You will also notice that a button 'Work on mapped Tasks' appears at the top of the Challenges list. By clicking this button, you create a Virtual Challenge that consists of all the currently visible Tasks. If you want, you can use the filters to narrow down the Tasks further before you create your Virtual Challenge. FIXME true?
+
+![](https://user-images.githubusercontent.com/120452/37783936-adfe2368-2dc4-11e8-8034-de5a5152995c.gif)
 
 ## News for Challenge Authors
 
