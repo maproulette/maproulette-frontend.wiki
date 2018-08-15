@@ -11,3 +11,6 @@ This is a list of resources we can use to populate the Help page.
 
 ## API doc
 http://maproulette.org/docs/swagger-ui/index.html?url=/assets/swagger.json
+
+## Videos
+https://youtu.be/6cg326aETDg
