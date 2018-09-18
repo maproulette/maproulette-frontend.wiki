@@ -55,11 +55,9 @@ To comment on a Task or review previous comments, look for the comment field bel
 
 ### Virtual Challenges
 
-**This feature is not yet enabled on maproulette.org. The final user interface may look different from what is pictured here.**
-
 A new concept in MapRoulette is the Virtual Challenge. This is still very much a work in progress and something we would really like your feedback on. A Virtual Challenge is an impromptu Challenge you can create yourself out of the available Tasks for the area you are interested in. This lets you systematically solve all MapRoulette tasks, across Challenges, in your area. This can be fun and useful for a Mapping Party!
 
-To create a Virtual Challenge, go to the main Challenge list view by clicking on *Challenges* in the top menu. Next, use the map to zoom in to the area you are interested in. When zoomed in far enough, you will see that individual tasks are loaded and displayed on the map. You will also notice that a button 'Work on mapped Tasks' appears at the top of the Challenges list. By clicking this button, you create a Virtual Challenge that consists of all the currently visible Tasks. If you want, you can use the filters to narrow down the Tasks further before you create your Virtual Challenge.
+To create a Virtual Challenge, go to the main Challenge list view by clicking on *Challenges* in the top menu. Next, use the map to zoom in to the area you are interested in. When zoomed in far enough, you will see that individual tasks are loaded and displayed on the map. You will also notice that a button 'Work on mapped Tasks' appears at the top of the Challenges list. By clicking this button, you create a Virtual Challenge (you'll be asked for a challenge name) that consists of all the currently visible Tasks. If you want, you can use the filters to narrow down the Tasks further before you create your Virtual Challenge.
 
 ![](https://user-images.githubusercontent.com/120452/37783936-adfe2368-2dc4-11e8-8034-de5a5152995c.gif)
 
