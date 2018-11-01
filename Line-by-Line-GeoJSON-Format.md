@@ -1,5 +1,3 @@
-> Note: This feature will be included in the next release and may not yet be available
-
 The structure of traditional GeoJSON files isn't very conducive to streaming, resulting in files being pulled completely into memory during task creation. That naturally limits the size of files that can be processed.
 
 For challenges containing a large number of tasks, we recommend an alternative line-by-line format instead. Each line in the file should represent a standalone [FeatureCollection](https://tools.ietf.org/html/rfc7946#section-3.3) JSON object that encapsulates a single task. During processing, only one line of the file need be pulled into memory and parsed at a time, making it possible to support very large files.
