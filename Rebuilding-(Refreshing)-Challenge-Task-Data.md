@@ -4,7 +4,7 @@ As a challenge owner, you may wish to occasionally rebuild the tasks in your cha
 
 In order for your challenge to be rebuildable, each task feature must contain a supported id property with a unique id (within the challenge) so that existing tasks can be matched up with updated feature data. Challenge tasks generated from Overpass queries automatically contain ids (including exported GeoJSON files from Overpass Turbo), so nothing more is required. But for challenges with tasks generated from local or remote GeoJSON, you will need to ensure these ids are included if you wish your challenge to be rebuildable.
 
-As of this writing, supported id property names are: `id`, `@id`, `osmid`, and `name`.
+As of this writing, supported id property names are: `id`, `@id`, `osmid`, and `name` (they will be checked in that order).
 
 For example, the following feature representing a museum contains an id property named `@id`:
 
