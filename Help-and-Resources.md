@@ -1,7 +1,7 @@
 This is a list of resources we can use to populate the Help page.
 
 ## Diary posts
-* https://www.openstreetmap.org/user/mvexel/diary/44325
+* [MapRoulette 3 Introduction](https://www.openstreetmap.org/user/mvexel/diary/44325)
 * [Virtual Challenges](https://www.openstreetmap.org/user/mvexel/diary/44578)
 * [Creating a Challenge](https://www.openstreetmap.org/user/mvexel/diary/46863)
 
