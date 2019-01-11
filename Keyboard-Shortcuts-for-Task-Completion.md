@@ -11,7 +11,7 @@ At the time of writing, the following shortcuts are available:
 | r   | Edit in JOSM                                              |
 | t   | Edit in new JOSM layer                                    |
 | y   | Edit just task features in JOSM                           |
-| l   | Edit in Level0                                            |
+| v   | Edit in Level0                                            |
 | q   | Not an issue                                              |
 | w   | Skip                                                      |
 | f   | I fixed it <sup>[1](#afteredit)</sup>                     |
