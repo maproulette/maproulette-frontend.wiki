@@ -1,6 +1,10 @@
-The structure of traditional GeoJSON files isn't very conducive to streaming, resulting in files being pulled completely into memory during task creation. That naturally limits the size of files that can be processed.
+There are a couple of scenarios where using a single GeoJSON file to represent an entire Challenge may not be ideal:
 
-For challenges containing a large number of tasks, we recommend an alternative line-by-line format instead. Each line in the file should represent a standalone [FeatureCollection](https://tools.ietf.org/html/rfc7946#section-3.3) JSON object that encapsulates a single task. During processing, only one line of the file need be pulled into memory and parsed at a time, making it possible to support very large files.
+* the structure of traditional GeoJSON files isn't very conducive to streaming, resulting in files being pulled completely into memory during task creation and thus limiting the size of files that can be processed
+
+* the [GeoJSON spec](https://tools.ietf.org/html/rfc7946) does not allow FeatureCollections to be nested within other FeatureCollections, which means that it's not possible for a single task to contain multiple features with their own sets of properties to identify things like their OSM ids (you would have to use a GeometryCollection, and all the geometries in the collection share a single set of properties)
+
+For challenges containing more than a small number of tasks -- or where multiple Features per task are needed -- we recommend an alternative line-by-line format instead. Each line in the file should represent a standalone [FeatureCollection](https://tools.ietf.org/html/rfc7946#section-3.3) JSON object that encapsulates a single task. During processing, only one line of the file need be pulled into memory and parsed at a time, making it possible to support very large files. And, since each task is represented by a FeatureCollection, it's possible to support multiple individual Features with their own properties (and thus OSM ids) within the task.
 
 As a simple example, a line-by-line GeoJSON file with three tasks might look like this:
 ```javascript
