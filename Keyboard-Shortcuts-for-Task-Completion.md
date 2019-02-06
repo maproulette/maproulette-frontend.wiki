@@ -7,6 +7,8 @@ At the time of writing, the following shortcuts are available:
 | +   | Zoom in map                                               |
 | -   | Zoom out map                                              |
 | 0   | Fit map to task features                                  |
+| s   | Toggle task features layer                                |
+| o   | Toggle OSM data layer (takes a moment to load)            |
 | e   | Edit in Id                                                |
 | r   | Edit in JOSM                                              |
 | t   | Edit in new JOSM layer                                    |
