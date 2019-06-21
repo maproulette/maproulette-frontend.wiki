@@ -37,9 +37,9 @@ For example, the following feature representing a museum contains both a field n
 
 For example, if an updated GeoJSON file contained new opening hours for the museum above, the feature in the updated GeoJSON file should contain a supported id property with the value of `relation/1553447` so that it will be successfully matched with the existing task for the museum and not result in a duplicated task.
 
-## Optionally removing unmatched incomplete tasks
+## Optionally removing incomplete tasks first
 
-When you initiate a Rebuild, you will be presented with a dialog that offers some details about the process along with an option (off by default) to remove unmatched incomplete tasks. This can be useful if your GeoJSON represents the full list of features that still need to be addressed, and you wish to clear out old incomplete tasks that are no longer needed (perhaps they were attended to outside of MapRoulette).
+When you initiate a Rebuild, you will be presented with a dialog that offers some details about the process along with an option (off by default) to first remove incomplete tasks. This can be useful if your GeoJSON represents the full list of features that still need to be addressed, and you wish to clear out old incomplete tasks that are no longer needed (perhaps they were attended to outside of MapRoulette).
 
 If you check this option, then incomplete tasks (either untouched or skipped) will first be deleted from the challenge and then recreated as needed based from the latest source data. Tasks in other statuses will not be removed.
 
