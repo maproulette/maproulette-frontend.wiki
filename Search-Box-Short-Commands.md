@@ -5,7 +5,7 @@ When searching for challenges, the search box now supports short-commands that c
 
 `n/` Perform [nominatum](https://nominatim.openstreetmap.org/) search of geographic name and move map to resulting bounds
 
-`p/` Search by project name _(coming in v3.2.2)_
+`p/` Search by project name
 
 
 ## Details and Examples
@@ -42,8 +42,6 @@ n/moscow
 ```
 ---
 `p/` performs a case-insensitive search by project name, presenting challenges that are in a project matching (or partially matching) the searched name
-
-> Coming in v3.2.2 release
 
 ### Examples:
 Show challenges in the mvexel project
