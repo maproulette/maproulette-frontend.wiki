@@ -23,6 +23,12 @@ At the time of writing, the following shortcuts are available:
 | h   | Previous Task <sup>[2](#afterstatus)</sup>                |
 | l   | Next Task <sup>[2](#afterstatus)</sup>                    |
 
+### Confirmation Step
+
+* The comment box will now automatically receive focus so you can immediately begin typing your comment
+* [Shift]-Enter submits confirmation
+
+---
 
 <b name="afteredit">1</b>: shortcut is only available after editing has been initiated
 
