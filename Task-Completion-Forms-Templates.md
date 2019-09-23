@@ -2,6 +2,8 @@
 
 It may occasionally be useful to allow mappers to provide to Challenge owners some additional information as they work through tasks. MapRoulette now supports the ability to embed a very basic form in the Challenge Instructions, which mappers can optionally complete for each task. Responses are included in CSV and GeoJSON exports of the challenge.
 
+[[images/basic_template.gif | width = 500px ]]
+
 To add form fields, simply setup one or more of the following templates in your Challenge Instructions:
 
 > Note that template fields use *three* curly braces instead of the usual two used for traditional mustache tags
