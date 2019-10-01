@@ -17,19 +17,19 @@ Here is an example that proposes to modify a Way by setting its `foo` tag to the
   "properties": {
     "building": "yes",
     "@id": "way/243499890",
-    "maproulette": {                               <---- special maproulette property 
-      "suggestedFix": {                            <---- suggested fix 
-        "meta": {                                  <---- meta section 
+    "maproulette": {                              <---- special maproulette property 
+      "suggestedFix": {                           <---- suggested fix 
+        "meta": {                                 <---- meta section 
           "version": 1
         },
-        "operations": [                            <---- operations section 
+        "operations": [                           <---- operations section 
           {
-            "operationType": "modifyElement",      <---- independent operation 
+            "operationType": "modifyElement",     <---- independent operation 
             "data": {
               "id": "way/243499890",
               "operations": [
                 {
-                  "operation": "setTags",          <---- dependent operation 
+                  "operation": "setTags",         <---- dependent operation 
                   "data": {
                     "foo": "bar"
                   }
@@ -119,7 +119,7 @@ Example:
 }
 ```
 
-Status: limited support in development
+Status: limited support under development
 
 
 #### modifyElement
