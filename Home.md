@@ -8,7 +8,9 @@ On this wiki, you will find all the resources you need to use MapRoulette.org, c
 
 The MapRoulette team appreciates your bug reports, suggestions for new features, code submissions and any other ideas and offers of help very much. Thank you in advance! Please create an [issue](https://github.com/maproulette/maproulette3/issues), or you can email us at `maproulette@maproulette.org`.
 
-# MapRoulette Basics
+# Improving OSM with MapRoulette
+
+## Basics
 
 * [Setting your OSM Editor](https://github.com/osmlab/maproulette3/wiki/Setting-your-default-OSM-Editor)
 * [Setting your Map Base Layer](https://github.com/osmlab/maproulette3/wiki/Setting-your-Map-Base-Layer)
@@ -22,13 +24,16 @@ The MapRoulette team appreciates your bug reports, suggestions for new features,
 * Using Keyboard Shortcuts
 * Using Layouts
 
-# Creating and Managing Challenges
+# Creating and Managing Challenges on MapRoulette
 
 * [Creating Quick Fix Challenges](https://github.com/osmlab/maproulette3/wiki/Creating-Quick-Fix-Challenges)
 
 # Working as a Team
 
 # Interacting with the MapRoulette API
+
+* [Full API Documentation](https://maproulette.org/docs/swagger-ui/index.html?url=/assets/swagger.json) (Swagger)
+* Usage Examples
 
 # Contributing to the Code
 
