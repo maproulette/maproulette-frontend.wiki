@@ -37,6 +37,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 * Projects and Project Managers
 * Reviewing
 * Exporting Challenge Data
+* Using MapRoulette Hashtags
 
 # Interacting with the MapRoulette API
 
