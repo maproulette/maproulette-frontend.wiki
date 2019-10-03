@@ -1,5 +1,3 @@
-> Note: this page describes an upcoming feature that may not yet be available in the latest MapRoulette release
-
 MapRoulette supports the display of system notices -- such as notice of upcoming maintenance -- through a simple external JSON file that can be hosted anywhere (including a GitHub repo). You simply need to specify the URL to the file in the `REACT_APP_SYSTEM_NOTICES_URL` .env configuration variable.
 
 The JSON file should represent a single object with a top-level `notices` array of notice objects. Any other top-level fields are ignored.
