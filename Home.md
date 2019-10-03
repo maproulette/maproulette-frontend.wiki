@@ -20,15 +20,16 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 
 ## Advanced Topics
 
-* Messages
-* [Virtual Challenges](https://www.openstreetmap.org/user/mvexel/diary/44578)
+* [Notifications and Email](https://www.openstreetmap.org/user/mvexel/diary/48234) _link to OSM diary for now_
+* [Virtual Challenges](https://www.openstreetmap.org/user/mvexel/diary/44578) _link to OSM diary for now_
 * [Using Keyboard Shortcuts](https://github.com/osmlab/maproulette3/wiki/Keyboard-Shortcuts-for-Task-Completion)
 * Using Layouts
+* [Using Mapillary Images](https://www.openstreetmap.org/user/mvexel/diary/390353) _link to OSM diary for now_
 
 # Creating and Managing Challenges on MapRoulette
 
 * [Creating Quick Fix Challenges](https://github.com/osmlab/maproulette3/wiki/Creating-Quick-Fix-Challenges)
-* [Creating a Challenge](https://www.openstreetmap.org/user/mvexel/diary/46863) _on OSM diaries, slightly outdated_
+* [Creating a Challenge](https://www.openstreetmap.org/user/mvexel/diary/46863) _link to OSM diary for now_
 * Using Overpass queries to create Challenges
 * [Keeping your Challenges fresh](https://github.com/osmlab/maproulette3/wiki/Rebuilding-(Updating)-Challenge-Task-Data)
 
@@ -36,7 +37,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 # Working as a Team
 
 * Projects and Project Managers
-* Reviewing
+* [Reviewing](https://www.openstreetmap.org/user/mvexel/diary/48234) _link to OSM diary for now_
 * Exporting Challenge Data
 * Using MapRoulette Hashtags
 
