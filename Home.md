@@ -18,7 +18,7 @@ The MapRoulette team appreciates your bug reports, suggestions for new features,
 * Your Dashboard
 * Discovering Challenges
 
-# Advanced Topics
+## Advanced Topics
 
 * Messages
 * Using Keyboard Shortcuts
