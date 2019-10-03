@@ -10,8 +10,18 @@ The MapRoulette team appreciates your bug reports, suggestions for new features,
 
 # MapRoulette Basics
 
+* [Your User Profile]()
+* [Earning Points and the Leaderboard]()
+* [Your Dashboard]()
+* [Discovering Challenges]()
+
 # Creating and Managing Challenges
 
 # Working as a Team
 
 # Interacting with the MapRoulette API
+
+# Contributing to the Code
+
+* [Setting up the MapRoulette back end](https://github.com/maproulette/maproulette2/blob/master/README.md)
+* [Setting up the MapRoulette front end](https://github.com/osmlab/maproulette3/blob/master/README.md)
