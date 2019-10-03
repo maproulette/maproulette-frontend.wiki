@@ -15,8 +15,12 @@ The MapRoulette team appreciates your bug reports, suggestions for new features,
 * Earning Points and the Leaderboard
 * Your Dashboard
 * Discovering Challenges
+
+# Advanced Topics
+
 * Messages
 * Using Keyboard Shortcuts
+* Using Layouts
 
 # Creating and Managing Challenges
 
