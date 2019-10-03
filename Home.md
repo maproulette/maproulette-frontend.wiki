@@ -39,7 +39,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 * Projects and Project Managers
 * [Reviewing](https://www.openstreetmap.org/user/mvexel/diary/48234) _link to OSM diary for now_
 * Exporting Challenge Data
-* Using MapRoulette Hashtags
+* [Using MapRoulette Hashtags](https://www.openstreetmap.org/user/mvexel/diary/390353) _link to OSM diary for now_
 
 # Interacting with the MapRoulette API
 
