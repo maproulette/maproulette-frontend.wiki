@@ -21,7 +21,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 ## Advanced Topics
 
 * Messages
-* Using Keyboard Shortcuts
+* [Using Keyboard Shortcuts](https://github.com/osmlab/maproulette3/wiki/Keyboard-Shortcuts-for-Task-Completion)
 * Using Layouts
 
 # Creating and Managing Challenges on MapRoulette
