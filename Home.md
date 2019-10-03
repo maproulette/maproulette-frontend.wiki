@@ -21,6 +21,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 ## Advanced Topics
 
 * Messages
+* [Virtual Challenges](https://www.openstreetmap.org/user/mvexel/diary/44578)
 * [Using Keyboard Shortcuts](https://github.com/osmlab/maproulette3/wiki/Keyboard-Shortcuts-for-Task-Completion)
 * Using Layouts
 
