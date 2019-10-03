@@ -6,7 +6,7 @@ Besides the website maproulette.org, there is also a full API that you can use t
 
 On this wiki, you will find all the resources you need to use MapRoulette.org, create and manage Challenges, see statistics and interact with the MapRoulette API.
 
-The MapRoulette team appreciates your bug reports, suggestions for new features, code submissions and any other ideas and offers of help very much. Thank you in advance! Please create an [issue](https://github.com/maproulette/maproulette3/issues), or you can email us at `maproulette@maproulette.org`.
+Topics below that are not links yet are not written yet :( Help is welcome! If you have suggestions for this documentation, or don't understand how something works, please email us at maproulette@maproulette.org or [open  a new issue](https://github.com/osmlab/maproulette3/issues).
 
 # Improving OSM with MapRoulette
 
@@ -29,6 +29,10 @@ The MapRoulette team appreciates your bug reports, suggestions for new features,
 * [Creating Quick Fix Challenges](https://github.com/osmlab/maproulette3/wiki/Creating-Quick-Fix-Challenges)
 
 # Working as a Team
+
+* Projects and Project Managers
+* Reviewing
+* Exporting Challenge Data
 
 # Interacting with the MapRoulette API
 
