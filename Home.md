@@ -14,7 +14,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 
 * [Setting your OSM Editor](https://github.com/osmlab/maproulette3/wiki/Setting-your-default-OSM-Editor)
 * [Setting your Map Base Layer](https://github.com/osmlab/maproulette3/wiki/Setting-your-Map-Base-Layer)
-* Earning Points and the Leaderboard
+* [Earning Points and the Leaderboard](https://github.com/osmlab/maproulette3/wiki/Point-Scoring)
 * Your Dashboard
 * Discovering Challenges
 
