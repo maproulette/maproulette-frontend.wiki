@@ -28,6 +28,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 # Creating and Managing Challenges on MapRoulette
 
 * [Creating Quick Fix Challenges](https://github.com/osmlab/maproulette3/wiki/Creating-Quick-Fix-Challenges)
+* [Creating a Challenge](https://www.openstreetmap.org/user/mvexel/diary/46863) _on OSM diaries, slightly outdated_
 
 # Working as a Team
 
