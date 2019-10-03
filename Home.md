@@ -10,7 +10,8 @@ The MapRoulette team appreciates your bug reports, suggestions for new features,
 
 # MapRoulette Basics
 
-* [Your User Profile]()
+* [Setting your OSM Editor](https://github.com/osmlab/maproulette3/wiki/Setting-your-default-OSM-Editor)
+* [Setting your Map Base Layer](https://github.com/osmlab/maproulette3/wiki/Setting-your-Map-Base-Layer)
 * [Earning Points and the Leaderboard]()
 * [Your Dashboard]()
 * [Discovering Challenges]()
