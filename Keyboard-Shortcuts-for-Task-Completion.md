@@ -14,6 +14,7 @@ At the time of writing, the following shortcuts are available:
 | t   | Edit in new JOSM layer                                    |
 | y   | Edit just task features in JOSM                           |
 | v   | Edit in Level0                                            |
+| a   | Edit in RapiD                                             |
 | q   | Not an issue                                              |
 | w   | Skip                                                      |
 | f   | I fixed it <sup>[1](#afteredit)</sup>                     |
