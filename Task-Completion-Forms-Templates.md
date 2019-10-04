@@ -1,5 +1,3 @@
-> Note: this page describes an upcoming feature that may not yet be available in the latest release
-
 It may occasionally be useful to allow mappers to provide to Challenge owners some additional information as they work through tasks. MapRoulette now supports the ability to embed a very basic form in the Challenge Instructions, which mappers can optionally complete for each task. Responses are included in CSV and GeoJSON exports of the challenge.
 
 [[images/basic_template.gif | width = 500px ]]
