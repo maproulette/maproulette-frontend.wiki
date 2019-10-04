@@ -10,6 +10,8 @@ The Challenge list has a default 'Smart' sorting strategy that puts Featured and
 
 MapRoulette offers powerful filters to help you uncover Challenges you may be interested in. There are four types of filters at the moment: Topic, Difficulty, Location and Text.
 
+You can combine these filters as you wish.
+
 ## By Topic
 
 The creator of a Challenge will assign a Topic to it from a pre-defined list. For example, a Challenge that looks at fixing coastlines will have the topic 'Water', and a Challenge that looks at fixing the tagging of Burger King restaurants will fall under 'Points / Areas of Interest'. You can select one of these Topics to quickly narrow down the list to only show the relevant Challenges.
@@ -32,4 +34,8 @@ If you allow browser geolocation, you can also use 'Near Me' to focus on Challen
 
 > The location filters use the Challenges' bounding boxes to match location. It is not guaranteed that all  Challenges in the results list will actually have Tasks within the map extent.
 
-See also [Virtual Challenges]() for a technique to work on all Tasks within a small geographical area.
+See also [Virtual Challenges](https://github.com/osmlab/maproulette3/wiki/Virtual-Challenges) for a different way to work on all Tasks within a small geographical area.
+
+## By Text
+
+You can type any text you want into the text search box at the top to narrow down the list by any phrase you want. The filter will look at text in the Challenge titles and descriptions.
