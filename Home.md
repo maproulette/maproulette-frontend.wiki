@@ -23,7 +23,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 * [Notifications and Email](https://www.openstreetmap.org/user/mvexel/diary/48234) _link to OSM diary for now_
 * [Virtual Challenges](https://github.com/osmlab/maproulette3/wiki/Virtual-Challenges)
 * [Using Keyboard Shortcuts](https://github.com/osmlab/maproulette3/wiki/Keyboard-Shortcuts-for-Task-Completion)
-* [Using Layouts](https://github.com/osmlab/maproulette3/wiki/Using-Layouts)
+* 🆕[Using Layouts](https://github.com/osmlab/maproulette3/wiki/Using-Layouts)
 * [Using Mapillary Images](https://www.openstreetmap.org/user/mvexel/diary/390353) _link to OSM diary for now_
 * 🆕[Solving Multiple Tasks Together](https://github.com/osmlab/maproulette3/wiki/Solving-Multiple-Tasks-Together)
 
