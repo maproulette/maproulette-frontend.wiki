@@ -25,7 +25,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 * [Using Keyboard Shortcuts](https://github.com/osmlab/maproulette3/wiki/Keyboard-Shortcuts-for-Task-Completion)
 * [Using Layouts](https://github.com/osmlab/maproulette3/wiki/Using-Layouts)
 * [Using Mapillary Images](https://www.openstreetmap.org/user/mvexel/diary/390353) _link to OSM diary for now_
-* [Solving Multiple Tasks Together](https://github.com/osmlab/maproulette3/wiki/Solving-Multiple-Tasks-Together)
+* 🆕[Solving Multiple Tasks Together](https://github.com/osmlab/maproulette3/wiki/Solving-Multiple-Tasks-Together)
 
 # Creating and Managing Challenges on MapRoulette
 
