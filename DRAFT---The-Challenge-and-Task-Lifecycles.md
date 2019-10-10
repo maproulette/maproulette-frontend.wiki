@@ -51,6 +51,8 @@ A Task goes through various lifecycle states. Most states can be set manually by
 ## `READY`
 The Task exists and is visible to Mappers if the Challenge it belongs to is set to `PUBLISHED`.
 
+A `READY` Task is Mappable.
+
 ### Triggering Events
 * The Task is successfully created using the [`POST /challenge/{id}/tasks` API call](https://maproulette.org/docs/swagger-ui/index.html?url=/assets/swagger.json#/Challenge/createChildren)
 * The Task is successfully created in the Challenge Administration screen
@@ -59,6 +61,8 @@ The Task exists and is visible to Mappers if the Challenge it belongs to is set 
 ## `SKIPPED`
 The Task exists and is visible to Mappers if the Challenge it belongs to is set to `PUBLISHED`. Functionally similar to `READY`.
 
+A `SKIPPED` Task is Mappable.
+
 ### Triggering Events
 * A Mapper skipped the Task
 * The Task is set to `SKIPPED` using the `PUT /challenge/{id}/task/status` API call **Does not currently exist**
@@ -66,7 +70,7 @@ The Task exists and is visible to Mappers if the Challenge it belongs to is set 
 ## `TOOHARD`
 The Task exists and is visible to Mappers if the Challenge it belongs to is set to `PUBLISHED`. Functionally similar to `READY`.
 
-When a Mapper marks a Task as `Too Hard`, a counter associated with the Task is incremented. When the counter reaches the threshold set by the owner for the amount of times a Task can be marked as `Too Hard`, the task will be set to `UNMAPPABLE`.
+A `TOOHARD` Task is Mappable. However, when a Mapper marks a Task as `Too Hard`, a counter associated with the Task is incremented. When the counter reaches the threshold set by the owner for the amount of times a Task can be marked as `Too Hard`, the task will be set to `UNMAPPABLE`.
 
 ### Triggering Events
 * A Mapper marked the Task as Too Hard AND the threshold is not reached (see above)
@@ -75,7 +79,7 @@ When a Mapper marks a Task as `Too Hard`, a counter associated with the Task is 
 ## `NOISSUE`
 The Task exists and is visible to Mappers if the Challenge it belongs to is set to `PUBLISHED`. Functionally similar to `READY`.
 
-When a Mapper marks a Task as `Not an Issue`, a counter associated with the Task is incremented. When the counter reaches the threshold set by the owner for the amount of times a Task can be marked as `Not an Issue`, the task will be set to `UNMAPPABLE`.
+A `NOISSUE` Task is Mappable. When a Mapper marks a Task as `Not an Issue`, a counter associated with the Task is incremented. When the counter reaches the threshold set by the owner for the amount of times a Task can be marked as `Not an Issue`, the task will be set to `UNMAPPABLE`.
 
 ### Triggering Events
 * A Mapper marked the Task as Too Hard AND the threshold is not reached (see above)
