@@ -67,23 +67,16 @@ A `SKIPPED` Task is Mappable.
 * A Mapper skipped the Task
 * The Task is set to `SKIPPED` using the `PUT /challenge/{id}/task/status` API call **Does not currently exist**
 
-## `TOOHARD`
+## `FLAGGED`
 The Task exists and is visible to Mappers if the Challenge it belongs to is set to `PUBLISHED`. Functionally similar to `READY`.
 
-A `TOOHARD` Task is Mappable. However, when a Mapper marks a Task as `Too Hard`, a counter associated with the Task is incremented. When the counter reaches the threshold set by the owner for the amount of times a Task can be marked as `Too Hard`, the task will be set to `UNMAPPABLE`.
+A `FLAGGED` Task is Mappable. However, when a Mapper Flags a Task, a counter associated with the Task is incremented. When the counter reaches the threshold set by the owner for the amount of times a Task can be Flagged, the task will be set to `UNMAPPABLE`.
+
+Typically, Mappers will Flag a task if they consider it Unmappable - because of lack of evidence, the task doesn't apply, or it was already resolved. In the completion dialog, the Mapper can pick the reason for Flagging. Default reasons are "Lacks Evidence" and "Not an Issue". The Challenge owner can optionally supply additional reasons the Mapper can choose from.
 
 ### Triggering Events
-* A Mapper marked the Task as Too Hard AND the threshold is not reached (see above)
-* The Task is set to `TOOHARD` using the `PUT /challenge/{id}/task/status` API call **Does not currently exist**
-
-## `NOISSUE`
-The Task exists and is visible to Mappers if the Challenge it belongs to is set to `PUBLISHED`. Functionally similar to `READY`.
-
-A `NOISSUE` Task is Mappable. When a Mapper marks a Task as `Not an Issue`, a counter associated with the Task is incremented. When the counter reaches the threshold set by the owner for the amount of times a Task can be marked as `Not an Issue`, the task will be set to `UNMAPPABLE`.
-
-### Triggering Events
-* A Mapper marked the Task as Too Hard AND the threshold is not reached (see above)
-* The Task is set to `TOOHARD` using the `PUT /challenge/{id}/task/status` API call **Does not currently exist**
+* A Mapper Flags the Task AND the threshold is not reached (see above)
+* The Task is set to `FLAGGED` using the `PUT /challenge/{id}/task/status` API call **Does not currently exist**
 
 ## `FIXED`
 The Task exists and is marked as `Fixed` by a Mapper.
