@@ -8,6 +8,8 @@ On this wiki, you will find all the resources you need to use MapRoulette.org, c
 
 Topics below that are not links yet are not written yet :( Help is welcome! If you have suggestions for this documentation, or don't understand how something works, please email us at maproulette@maproulette.org or [open  a new issue](https://github.com/osmlab/maproulette3/issues).
 
+*Links marked with 📕 are OSM Diary entries.*
+
 # Improving OSM with MapRoulette
 
 ## Basics
@@ -17,20 +19,21 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 * [Earning Points and the Leaderboard](https://github.com/osmlab/maproulette3/wiki/Point-Scoring)
 * Your Dashboard
 * [Discovering Challenges](https://github.com/osmlab/maproulette3/wiki/Discovering-Interesting-Tasks-and-Challenges)
+* [About Quick Fix Challenges](https://www.openstreetmap.org/user/mvexel/diary/390984) 📕
 
 ## Advanced Topics
 
-* [Notifications and Email](https://www.openstreetmap.org/user/mvexel/diary/48234) _link to OSM diary for now_
+* [Notifications and Email](https://www.openstreetmap.org/user/mvexel/diary/48234) 📕
 * [Virtual Challenges](https://github.com/osmlab/maproulette3/wiki/Virtual-Challenges)
 * [Using Keyboard Shortcuts](https://github.com/osmlab/maproulette3/wiki/Keyboard-Shortcuts-for-Task-Completion)
 * 🆕[Using Layouts](https://github.com/osmlab/maproulette3/wiki/Using-Layouts)
-* [Using Mapillary Images](https://www.openstreetmap.org/user/mvexel/diary/390353) _link to OSM diary for now_
+* [Using Mapillary Images](https://www.openstreetmap.org/user/mvexel/diary/390353) 📕
 * 🆕[Solving Multiple Tasks Together](https://github.com/osmlab/maproulette3/wiki/Solving-Multiple-Tasks-Together)
 
 # Creating and Managing Challenges on MapRoulette
 
 * 🆕[Creating Quick Fix Challenges](https://github.com/osmlab/maproulette3/wiki/Creating-Quick-Fix-Challenges)
-* [Creating a Challenge](https://www.openstreetmap.org/user/mvexel/diary/46863) _link to OSM diary for now_
+* [Creating a Challenge](https://www.openstreetmap.org/user/mvexel/diary/46863) 📕
 * Using Overpass queries to create Challenges
 * [Keeping your Challenges fresh](https://github.com/osmlab/maproulette3/wiki/Rebuilding-(Updating)-Challenge-Task-Data)
 
@@ -38,9 +41,9 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 # Working as a Team
 
 * Projects and Project Managers
-* [Reviewing](https://www.openstreetmap.org/user/mvexel/diary/48234) _link to OSM diary for now_
+* [Reviewing](https://www.openstreetmap.org/user/mvexel/diary/48234) 📕
 * Exporting Challenge Data
-* [Using MapRoulette Hashtags](https://www.openstreetmap.org/user/mvexel/diary/390353) _link to OSM diary for now_
+* [Using MapRoulette Hashtags](https://www.openstreetmap.org/user/mvexel/diary/390353) 📕
 
 # Interacting with the MapRoulette API
 
