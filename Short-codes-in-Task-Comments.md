@@ -1,5 +1,3 @@
-> Note: This describes a newly-developed feature that may not yet be available in the latest MapRoulette release
-
 MapRoulette offers a "short-code" mechanism in Task comments for providing enhanced references to things like OpenStreetMap nodes/ways/relations and zoom/lat/lon map viewports. Short-codes are always surrounded by brackets (`[` and `]`).
 
 The following short-codes are currently supported:
