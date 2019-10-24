@@ -80,7 +80,7 @@ A suggested fix consists of one or more *independent* (or parent) operations whi
 This is a brief reference of operations. Note that support is limited in current versions of MapRoulette and, for illustrative purposes, examples may contain proposed or as-of-yet unimplemented operations that may be subject to change or forgone entirely.
 
 **Independent Operations**
-- `createElement`  *not yet supported*
+- `createElement`  *under development*
 - `modifyElement`  *supported in v3.4*
 - `deleteElement`  *not yet supported*
 
@@ -88,6 +88,7 @@ This is a brief reference of operations. Note that support is limited in current
 - `setFields` *not yet supported*
 - `setTags` *supported in v3.4*
 - `unsetTags` *supported in v3.4*
+- `exclusiveChoice` *under development*
 - `replaceMembers` *not yet supported*
 - `appendMembers` *not yet supported*
 - `prependMembers` *not yet supported*
@@ -202,3 +203,69 @@ Example:
 
 Status: supported as of MapRoulette v3.4
 
+#### exclusiveChoice
+Associates sets of dependent operations with mutually exclusive choices. The
+choices will be presented to the mapper and operations associated with the
+selected choice will be applied. Only one choice can be selected.
+
+`data` should be an array of two or more choices, each of which is an object
+that should contain a `label` field and an `operations` field. `label` should
+be a short string identifying the choice to mappers (or an object if multiple
+translations are to be provided -- see section below). `operations` should be
+an array of one or more dependent operations that are to be applied should that
+choice be selected.
+
+> Note: MapRoulette provides a mechanism for mappers to indicate that none
+> of the choices are appropriate; it is not necessary for you to offer an
+> extra choice for that scenario
+
+Example:
+```
+{
+  "operation": "exlusiveChoice",
+  "data": [{
+    "label": "Paved road",
+    "operations": [{
+      "operation": "setTags",
+      "data": {
+        "surface": "paved",
+      }
+    }],
+  }, {
+    "label": "Unpaved road",
+    "operations": [{
+      "operation": "setTags",
+      "data": {
+        "surface": "unpaved",
+      }
+    }],
+  }]
+}
+```
+
+Labels in Multiple Languages:
+
+Labels for the choices can optionally be provided in multiple languages.
+Instead of setting `label` to a string, set it to an object with a `default`
+field for the default label (shown if no translations match the user's locale)
+along with desired translations keyed by their respective [ISO 639-1 alpha-2
+code](http://www.loc.gov/standards/iso639-2/php/code_list.php) (second column).
+For example:
+
+```
+"label": {
+  "default": "Paved road",
+  "es": "camino pavimentado",
+  "fr": "rue pavée"
+}
+```
+
+In the above example, an `en` could also have been provided (duplicating the
+default entry), but it's not necessary since the default will be shown to any
+users who do not use es or fr locales.
+
+> Note: simply setting `label` to a string is equivalent to setting it to an
+> object containing only a `default` entry
+
+
+Status: under development
