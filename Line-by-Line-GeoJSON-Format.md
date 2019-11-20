@@ -13,4 +13,6 @@ As a simple example, a line-by-line GeoJSON file with three tasks might look lik
 {"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-83.129097,42.3111]},"properties":{"address":"8118 West Vernor","latitude":"42.3111","longitude":"-83.129097","business_name":"St. Gabriel Church"}}]}
 ```
 
-MapRoulette automatically detects the line-by-line format when processing GeoJSON files, so there is no need to use a different file extension or otherwise indicate that a file uses line-by-line formatting.
+MapRoulette automatically detects the line-by-line format when processing GeoJSON files, so there is no need to use a special file extension or otherwise indicate that a file uses line-by-line formatting.
+
+> Note that in order to be considered line-by-line format, the file must contain multiple FeatureCollections. A file with a single FeatureCollection -- even if represented on a single line -- will still be treated as a traditional GeoJSON file and its features split into separate tasks
