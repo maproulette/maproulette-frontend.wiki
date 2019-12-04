@@ -8,12 +8,12 @@ Each priority rule is setup with a data type, the name of the property to check,
 
 It is important that the data type on the rule is set correctly for the type of data found on the property.
 
-| Choose    | For                      |
-|:----------|:-------------------------|
-| String    | Text                     |
-| Integer   | Whole numbers            |
-| Double    | Decimal numbers          |
-| Long      | Really big whole numbers |
+| Choose    | For                                    |
+|:----------|:---------------------------------------|
+| String    | Text                                   |
+| Integer   | Whole numbers                          |
+| Double    | Decimal numbers                        |
+| Long      | Really big whole numbers (> 4 billion) |
 
 Multiple rules can be setup as a group for a given priority. Those rules are then either ANDed together (*all* rules in the group must positively match a task's properties for the task to be considered a match) or ORed together (*any* rule in the group must positively match a task's properties for the task to be considered a match). Furthermore, rules can be nested for greater granularity by choosing the "nested rule" type for a rule.
 
