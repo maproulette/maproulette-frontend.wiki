@@ -6,7 +6,7 @@ In addition, MapRoulette offers an editable "default" priority that will be appl
 
 Each priority rule is setup with a data type, the name of the property to check, a comparison operator, and a desired property value. For example, a rule setup using `string` `building` `equals` `yes` would match tasks with a `building` tag set to `yes`. The available comparison operators will change depending on the type. For example, an `integer` type will have numeric operators like `>` and `<` whereas a `string` type will have textual operators like `equals` and `contains`.
 
-It is important that the data type on the rule is set correctly for the type of data found on the tag.
+It is important that the data type on the rule is set correctly for the type of data found on the property.
 
 | Choose    | For                      |
 |:----------|:-------------------------|
