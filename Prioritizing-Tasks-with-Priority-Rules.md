@@ -17,4 +17,4 @@ It is important that the data type on the rule is set correctly for the type of 
 
 Multiple rules can be setup as a group for a given priority. Those rules are then either ANDed together (*all* rules in the group must positively match a task's properties for the task to be considered a match) or ORed together (*any* rule in the group must positively match a task's properties for the task to be considered a match). Furthermore, rules can be nested for greater granularity by choosing the "nested rule" type for a rule.
 
-> Note that if a task matches multiple priority groups, it will be assigned the *lowest* matching priority. For example, if it matches both the high-priority and medium-priority rules, it will be assigned medium priority
+> Note that if a task matches multiple priority groups, it will be assigned the *highest* matching priority. For example, if it matches both the high-priority and medium-priority rules, it will be assigned high priority
