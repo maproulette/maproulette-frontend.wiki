@@ -41,7 +41,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 # Working as a Team
 
 * Projects and Project Managers
-* Virtual Projects
+* [Virtual Projects](https://github.com/osmlab/maproulette3/wiki/Virtual-Projects)
 * [Reviewing](https://www.openstreetmap.org/user/mvexel/diary/48234) 📕
 * Exporting Challenge Data
 * [Using MapRoulette Hashtags](https://www.openstreetmap.org/user/mvexel/diary/390353) 📕
