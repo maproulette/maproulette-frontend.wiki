@@ -18,4 +18,6 @@ If you wish to filter against multiple properties simultaneously, choose "compou
 
 For example, if you wanted motorways with at least 6 lanes, you would choose "compound rule", set the first rule to Text with `highway` `equals` `motorway`, set the second rule to Number with `lanes` `>` `5`, and choose to AND them together.
 
-If you wish to filter against more than 2 properties, then you'll need to nest multiple compound rules.
+If you wish to filter against more than 2 properties, then you'll need to nest multiple compound rules. The screenshow below shows the setup of a search for tasks with a `name` property of `TransCanada Highway` and the `highway` property set to either `motorway` or `trunk`.
+
+[[images/compound_property_rule.png ]]
