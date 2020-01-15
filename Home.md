@@ -26,15 +26,15 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 * [Notifications and Email](https://www.openstreetmap.org/user/mvexel/diary/48234) 📕
 * [Virtual Challenges](https://github.com/osmlab/maproulette3/wiki/Virtual-Challenges)
 * [Using Keyboard Shortcuts](https://github.com/osmlab/maproulette3/wiki/Keyboard-Shortcuts-for-Task-Completion)
-* 🆕[Using Layouts](https://github.com/osmlab/maproulette3/wiki/Using-Layouts)
+* [Using Layouts](https://github.com/osmlab/maproulette3/wiki/Using-Layouts)
 * [Using Mapillary Images](https://www.openstreetmap.org/user/mvexel/diary/390353) 📕
-* 🆕[Solving Multiple Tasks Together](https://github.com/osmlab/maproulette3/wiki/Solving-Multiple-Tasks-Together)
+* [Solving Multiple Tasks Together](https://github.com/osmlab/maproulette3/wiki/Solving-Multiple-Tasks-Together)
 
 # Creating and Managing Challenges on MapRoulette
 
-* 🆕[Creating Quick Fix Challenges](https://github.com/osmlab/maproulette3/wiki/Creating-Quick-Fix-Challenges)
+* [Creating Quick Fix Challenges](https://github.com/osmlab/maproulette3/wiki/Creating-Quick-Fix-Challenges)
 * [Creating a Challenge](https://www.openstreetmap.org/user/mvexel/diary/46863) 📕
-* [Using Overpass queries to create Challenges](Using-Overpass-queries-to-create-Challenges) 🚜
+* 🆕 [Using Overpass queries to create Challenges](Using-Overpass-queries-to-create-Challenges) 🚜
 * [Keeping your Challenges fresh](https://github.com/osmlab/maproulette3/wiki/Rebuilding-(Updating)-Challenge-Task-Data)
 
 
