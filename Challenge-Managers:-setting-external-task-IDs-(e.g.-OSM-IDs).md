@@ -2,7 +2,7 @@
 
 When possible, MapRoulette will assign your tasks unique external identifiers based on the fields or properties of their GeoJSON feature. It's common to use OSM ids for this purpose for features that have one. Among other things, using an OSM id allows MapRoulette to pass the id to editors like iD and JOSM so that they can preselect the feature during editing.
 
-As of MapRoulette v3.5.4, the name of the feature field or property to be used for this purpose can be specified during challenge creation. If you choose to specify a field or property, **be sure that it has a unique value for each feature in your GeoJSON**. It is your responsibility as the challenge creator to ensure this. Task features *missing* the specified field will be assigned a [random UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) as an external identifier.
+As of MapRoulette v3.5.4, the name of the feature field or property to be used for this purpose can be specified during challenge creation. If you choose to specify a field or property, **be sure that it has a unique value for each feature in your data**. It is your responsibility as the challenge creator to ensure this. Task features *missing* the specified field will be assigned a [random UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) as an external identifier.
 
 > Note: MapRoulette always inspects external identifiers to determine if they match the format of OSM ids before treating them as such, so a UUID will not get treated as an OSM id during task editing or other processes
 
@@ -18,3 +18,5 @@ name
 ```
 
 If none of those are found on either the feature fields or its properties, then a [random UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) is generated and assigned as an external identifier.
+
+> Note: if you subsequently edit your challenge and set (or change) which feature field or property to treat as the OSM id, you must rebuild your tasks for that change to take effect. As mentioned above, you must be very careful to ensure that each feature will have a unique value for the field/property
