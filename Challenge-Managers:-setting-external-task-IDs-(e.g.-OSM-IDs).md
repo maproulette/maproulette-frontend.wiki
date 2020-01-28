@@ -1,15 +1,20 @@
-MapRoulette will look for certain special fields and properties on your task feature to assign the task a unique external identifier. It's common to use an OSM id for this purpose for features that have one. Among other things, using an OSM id allows MapRoulette to pass the id to editors like iD and JOSM so that they can preselect the feature during editing.
+> Note: this page describes upcoming features that may not yet be available in the latest release
 
-> Note: there is currently an [open issue](https://github.com/osmlab/maproulette3/issues/952) to rethink how this process of external identification occurs, so it is likely to vary in future from what is documented below
+When possible, MapRoulette will assign your tasks unique external identifiers based on the fields or properties of their GeoJSON feature. It's common to use OSM ids for this purpose for features that have one. Among other things, using an OSM id allows MapRoulette to pass the id to editors like iD and JOSM so that they can preselect the feature during editing.
 
-At present, MapRoulette looks for external identifiers first on the feature fields and then within the feature's properties. It stops as soon as it finds a matching field or property. It looks for the following, in this order:
+As of MapRoulette v3.5.4, the name of the feature field or property to be used for this purpose can be specified during challenge creation. If you choose to specify a field or property, **be sure that it has a unique value for each feature in your GeoJSON**. It is your responsibility as the challenge creator to ensure this. Task features *missing* the specified field will be assigned a [random UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) as an external identifier.
+
+> Note: MapRoulette always inspects external identifiers to determine if they match the format of OSM ids before treating them as such, so a UUID will not get treated as an OSM id during task editing or other processes
+
+If you do not specify which field or property to use during challenge creation (or on MapRoulette versions prior to v3.5.4), MapRoulette will automatically scan your task features looking for certain special fields and properties to use as a unique external identifier.
+
+MapRoulette looks for external identifiers first on the feature fields and then within the feature's properties. It stops as soon as it finds a matching field or property. It looks for the following, in this order:
 ```
 id
 @id
 osmid
+osm_id   (added in v3.5.4)
 name
 ```
 
 If none of those are found on either the feature fields or its properties, then a [random UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) is generated and assigned as an external identifier.
-
-> Note: MapRoulette will always inspect external identifiers to determine if they match the format of OSM ids before treating them as such, so a UUID will not get treated as an OSM id.
