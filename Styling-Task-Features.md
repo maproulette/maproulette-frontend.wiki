@@ -9,10 +9,8 @@ The following simplestyle properties can be used:
 | stroke-opacity   | Translucency of outline         | LineStrings, Polygons
 | fill             | Fill color (inside the outline) | Polygons
 | fill-opacity     | Translucency of the fill        | Polygons
-| marker-color<sup>[1](#upcoming)</sup>     | Map marker color                | Points
-| marker-size<sup>[1](#upcoming)</sup>      | Map marker size                 | Points
-
-> <b name="upcoming">1</b>: Styling of points/nodes will be supported in the upcoming v3.5.5 of MapRoulette
+| marker-color     | Map marker color                | Points
+| marker-size      | Map marker size                 | Points
 
 Some notes and caveats:
 * colors need to be expressed as [web hex colors](https://en.wikipedia.org/wiki/Web_colors) or (slightly riskier) [common web color names](https://en.wikipedia.org/wiki/Web_colors#X11_color_names)
@@ -20,6 +18,7 @@ Some notes and caveats:
 * marker-size must be one of `small`, `medium`, or `large` (medium is the normal size)
 * fill colors can obscure OSM labels, so be careful about high fill-opacity values
 * use of colors used by OSM or MapRoulette to convey special meaning could confuse your mappers
+
 
 ### Example
 
