@@ -7,17 +7,17 @@ Current thinking about future developments impacts how we classify Challenges. T
 
 ## tl;dr 
 
-Here's a proposed classification of challenges
+Here's a proposed classification of Challenges:
 
-1. Classic
-2. Quick Fix Binary
-3. Quick Fix Multiple
+1. **Classic** - Task requires editing outside of MapRoulette
+2. **Quick Fix Binary** - Task requires a yes / no decision in MapRoulette, OSM updated directly
+3. **Quick Fix Multiple** - Task requires a choice between presented alternatives in MapRoulette, OSM updated directly. 
 
 Each of these have one of three spatial scopes:
 
-1. Global
-2. Regional
-3. Local
+1. Global - Tasks span the entire world
+2. Regional - Task span a country, province, state, county, city
+3. Local - Tasks span a county or city and require local knowledge to resolve
 
 ## Quick Fix challenges
 
@@ -25,7 +25,19 @@ Right now we only support the simple use case of 'is the proposed tag change cor
 
 This concept can be expanded in a variety of ways, outlined below
 
+### Binary Quick Fixes, geometry
+
+The Binary Quick Fix Challenge can be applied to geometries as well, in the following ways.
+
+1. Manually importing atomic geometries, for example building footprints, bus stops, named mountain peaks...
+2. Disambiguation, comparing two geometries / POI that are suspected to be the same, proposing to remove one of the two or merging them together, whichever is appropriate.
+
 ### Multiple Choice Quick Fixes
+
+The mapper is offered a limited number of alternatives to choose between. This could be either through a drop-down element or a side-by-side presentation, to be determined. Use cases include:
+
+1. Bike infrastructure on a road segment, choose between none, lanes, separate lanes.
+2. Type of road intersection
 
 ## Local Knowledge challenges
 
