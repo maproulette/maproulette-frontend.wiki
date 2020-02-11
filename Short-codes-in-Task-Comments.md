@@ -38,3 +38,19 @@ For convenience, a complete OSM map url can also be used instead, e.g. `[https:/
 
 
 Viewport short-codes will be displayed as links to OpenStreetMap for the referenced location at the specified zoom. However, if the reader has configured JOSM as their current MapRoulette editor, then clicking on the link will instead zoom JOSM to the referenced viewport.
+
+
+## Mention other users
+
+While not strictly a short-code, you can "mention" other users in comments with `@username` (no spaces) or `[@user name]` (spaces allowed). The user will receive an in-app notification that they've been mentioned in a comment, unless they've chosen to disable those notifications.
+
+**Examples:**
+
+Mention user "abc": `Hello @abc`
+
+Mention user "example user" (with spaces): `Hello [@example user]`
+
+
+**Behavior:**
+
+By default, the mentioned user will receive an in-app notification informing them that they've been mentioned in a comment. Depending on how the user has customized their notification settings, however, they may also receive an email notification (either immediately or rolled up into a daily digest of notifications) or the notification may be ignored completely.
