@@ -37,7 +37,7 @@ Note that if a task matches multiple filters -- or if the task also contains sim
 
 When working on a challenge that has custom styles applied, it may be useful to add the new Feature Style Legend widget to your workspace to serve as a basic reminder of what the custom styles indicate.
 
-[[images/style_legend.png]]
+[[images/style_legend.png | width = 500px]]
 
 
 ## Styling tasks directly with GeoJSON properties
