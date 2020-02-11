@@ -35,6 +35,10 @@ You'll be presented with the ability to specify one or more task styles that sho
 
 Note that if a task matches multiple filters -- or if the task also contains simplestyle GeoJSON properties (see below) -- all of the matching styles will be merged and applied.
 
+When working on a challenge that has custom styles applied, it may be useful to add the new Feature Style Legend widget to your workspace to serve as a basic reminder of what the custom styles indicate.
+
+[[images/style_legend.png]]
+
 
 ## Styling tasks directly with GeoJSON properties
 
