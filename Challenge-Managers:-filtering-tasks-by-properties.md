@@ -18,7 +18,7 @@ For example, if you wanted motorways with at least 6 lanes, you would choose "co
 
 If you wish to filter against more than 2 properties, then you'll need to nest multiple compound rules.
 
-As of v3.5.5, you no longer need to setup a compound rule if you simply wish to compare a property against multiple values (e.g. `highway` `equals` `motorway` or `trunk`). You can click the "Add Value" link to add multiple values to include in the comparison.
+As of v3.5.5, you no longer need to setup a compound rule if you simply wish to compare a property against multiple values (e.g. `highway` `equals` `motorway` or `trunk`). You can click the "Add Value" control to add multiple values to include in the comparison.
 
 The screenshow below shows the setup of a compound search for tasks with a `name` property of `TransCanada Highway` and the `highway` property set to either `motorway` or `trunk`.
 
