@@ -42,13 +42,15 @@ Viewport short-codes will be displayed as links to OpenStreetMap for the referen
 
 ## Mention other users
 
-While not strictly a short-code, you can "mention" other users in comments with `@username` (no spaces) or `[@user name]` (spaces allowed). The user will receive an in-app notification that they've been mentioned in a comment, unless they've chosen to disable those notifications.
+To "mention" a user, use `@` followed by their username, e.g. `[@username]`. For simple usernames that don't contain any spaces or punctuation, a simplified `@username` (ommitting the square brackets) can also be used. The user will receive an in-app notification that they've been mentioned in a comment, unless they've chosen to disable those notifications.
 
 **Examples:**
 
-Mention user "abc": `Hello @abc`
+Mention user "abc" (no spaces or punctuation): `Hello [@abc]` or `Hello @abc`
 
 Mention user "example user" (with spaces): `Hello [@example user]`
+
+Mention user "example.user" (with punctuation): `Hello [@example.user]`
 
 
 **Behavior:**
