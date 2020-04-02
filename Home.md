@@ -48,7 +48,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 
 # Interacting with the MapRoulette API
 
-* [Full API Documentation](https://maproulette.org/docs/swagger-ui/index.html?url=/assets/swagger.json) (Swagger)
+* [Full API Documentation](https://maproulette.org/docs/swagger-ui/index.html?url=/assets/swagger.json&docExpansion=none) (Swagger)
 * Usage Examples
 
 # Contributing to the Code
