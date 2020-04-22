@@ -1,0 +1,38 @@
+> Note: this page discusses an upcoming MapRoulette feature that will be released in v3.6 and may not yet be available on maproulette.org
+
+# Cooperative Challenges
+
+Cooperative Challenges allow in-progress (uncommitted) mapping work to be packaged with tasks so that mappers don't have to do all the work themselves from scratch. When a mapper chooses to edit the task in MapRoulette, the in-progress work will automatically be loaded into the mapper's editor so that they can verify and complete the work as needed.
+
+> Note: JOSM is currently the only supported editor for Cooperative Challenges, but integration with additional editors is under way
+
+Aside from the initial editing work being automatically loaded into the mapper's editor, the mapping workflow for Cooperative tasks is otherwise identical to normal tasks: the mapper still chooses to Edit the task, they still perform the editing work in their editor, they still upload and commit their work to OSM through their editor, and they still mark the task as Finished or another appropriate status in MapRoulette when complete.
+
+### Creating Cooperative Challenges
+
+To create a standard Cooperative Challenge, additional data must be included with each task, including an [OSMChange (.osc)](https://wiki.openstreetmap.org/wiki/OsmChange) file that represents the in-progress work that is to be loaded into the mapper's editor for the task. The additional data should be included in a `cooperativeWork` object associated with each task's `FeatureCollection` in the challenge's [line-by-line GeoJSON](Line-by-Line-GeoJSON-Format) file.
+
+The structure of the `cooperativeWork` object is designed to be flexible to support various options, formats, and encodings in the future, but at the moment only a very specific combination of values is supported.
+
+The following example demonstrates the structure, shown here over multiple lines for readability.
+
+```javascript
+{
+  "type": "FeatureCollection",
+  "features": [ ... ],            // omitted for readability
+  "cooperativeWork": {            // special `cooperativeWork` property
+    "meta": {
+      "version": 2,               // must be version `2` of the format
+      "type": 2                   // must be `2` for a standard cooperative challenge
+    },
+    "file": {                     // represents the file with in-progress work
+      "type": "xml",              // only `xml` is currently supported
+      "format": "osc",            // only `osc` is currently supported
+      "encoding": "base64",       // only `base64` is currently supported
+      "content": "..."            // the base64-encoded osc file
+    }
+  }
+}
+```
+
+The `features` for each task are used for all the usual things by MapRoulette (rendering the task on maps, geographical indexing, task prioritization, searching for tasks by feature properties, etc.) but are *not* incorporated into editing -- only the osc file is sent to the editor.
