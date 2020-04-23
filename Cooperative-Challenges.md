@@ -1,4 +1,4 @@
-> Note: this page discusses an upcoming MapRoulette feature that will be released in v3.6 and may not yet be available on maproulette.org
+> Note: this page discusses an upcoming MapRoulette feature that will be released in v3.6.0 and may not yet be available on maproulette.org
 
 # Cooperative Challenges
 
@@ -22,10 +22,10 @@ The following example demonstrates the structure, shown here over multiple lines
   "features": [ ... ],            // omitted for readability
   "cooperativeWork": {            // special `cooperativeWork` property
     "meta": {
-      "version": 2,               // must be version `2` of the format
-      "type": 2                   // must be `2` for a standard cooperative challenge
+      "version": 2,               // must be format version `2`
+      "type": 2                   // `2` for change file type
     },
-    "file": {                     // represents the file with in-progress work
+    "file": {                     // represents the change file with in-progress work
       "type": "xml",              // only `xml` is currently supported
       "format": "osc",            // only `osc` is currently supported
       "encoding": "base64",       // only `base64` is currently supported
@@ -34,5 +34,7 @@ The following example demonstrates the structure, shown here over multiple lines
   }
 }
 ```
+
+> Note: the file contents must be Base64-encoded using the Base 64 Alphabet as specified in table 1 of [RFC 4648](https://www.ietf.org/rfc/rfc4648.txt) (sometimes referred to as "basic" Base64 encoding)
 
 The `features` for each task are used for all the usual things by MapRoulette (rendering the task on maps, geographical indexing, task prioritization, searching for tasks by feature properties, etc.) but are *not* incorporated into editing -- only the osc file is sent to the editor.
