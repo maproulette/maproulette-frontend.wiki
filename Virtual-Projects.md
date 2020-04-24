@@ -1,5 +1,7 @@
 Virtual Projects provide a flexible means of loosely organizing disparate Challenges into ad-hoc groupings without having to move the challenges from their original projects. Whereas a challenge can only belong to a single standard project, it can be a member of any number of virtual projects. Anyone can create virtual projects and can add any challenge to their virtual project that is either publicly visible or to which they have at least read access (via permissions on the challenge's standard parent project). The admins of a virtual project can add other members to their virtual project, assigning them Read, Write, or Admin access.
 
+> Note: while you can add existing challenges to virtual projects, you cannot create new challenges within a virtual project. Challenges can only be created in standard projects (but can then be added to virtual projects)
+
 You can create a Virtual Project just like you would a regular Project. Just indicate that the Project you are creating is a Virtual Project:
 
 ![create project screenshot](https://user-images.githubusercontent.com/120452/70949151-ff40cd00-2054-11ea-981f-fd8fcb52c95d.png)
