@@ -1,8 +1,8 @@
-## :warning: Important Update: Quick Fix challenges are being deprecated
+## :warning: Important Update: Quick Fix challenges are now deprecated
 
-MapRoulette v3.6 will replace the entire suggested-fix concept with a new mechanism called *Cooperative Challenges* that allow uncommitted, in-progress work to be handed off to mappers for completion or verification. Cooperative Challenges will be much more flexible and support nearly any kind of edit. The old idea of "quick fix" challenges will still be possible with a new *Tag Fix* variant of cooperative challenges.
+MapRoulette v3.6 replaced the entire suggested-fix concept with a new mechanism called [[Cooperative Challenges|Cooperative-Challenges]] that allow uncommitted, in-progress work to be handed off to mappers for completion or verification. Cooperative Challenges will be much more flexible and support nearly any kind of edit. The old idea of "quick fix" challenges will still be possible with a new *Tag Fix* variant of cooperative challenges.
 
-Quick fix challenges -- documented below -- will continue to work in v3.6, but should now be considered deprecated. Additional documentation on Cooperative Challenges will be forthcoming as v3.6 gets closer to release.
+Quick fix challenges -- documented below -- will continue to work in v3.6, but are now considered deprecated.
 
 ---
 
