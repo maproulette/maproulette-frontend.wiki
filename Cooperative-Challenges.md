@@ -38,3 +38,94 @@ The following example demonstrates the structure, shown here over multiple lines
 > Note: the file contents must be Base64-encoded using the Base 64 Alphabet as specified in table 1 of [RFC 4648](https://www.ietf.org/rfc/rfc4648.txt) (sometimes referred to as "basic" Base64 encoding)
 
 The `features` for each task are used for all the usual things by MapRoulette (rendering the task on maps, geographical indexing, task prioritization, searching for tasks by feature properties, etc.) but are *not* incorporated into editing -- only the osc file is sent to the editor.
+
+### Creating Tag Fix Challenges
+
+If your changes consist purely of tag fixes, an alternative *Tag Fix* (formerly quick fix) style cooperative challenge can be created instead. MapRoulette will present the proposed tag changes to mappers during task completion and allow them to approve or reject the changes within MapRoulette, as well as modify the tags if needed. Approved changes are submitted directly to OSM by MapRoulette itself, removing the need for external
+editors.
+
+
+#### With the `mr-cli` utility
+As with standard cooperative challenges, the easiest way to create a Tag Fix challenge is with the [mr-cli](https://www.npmjs.com/package/@maproulette/mr-cli) command-line utility. See the tool's documentation for details and examples of use.
+
+#### With GeoJSON
+To aid with backwards compatibility, the GeoJSON structure of Tag Fix tasks is extremely similar to that of the old quick fix tasks, with only a few minor changes to the data envelope being required.
+
+```javascript
+{
+  "type": "FeatureCollection",
+  "features": [ ... ],            // omitted for readability
+  "cooperativeWork": {            // special `cooperativeWork` property
+    "meta": {
+      "version": 2,               // must be format version `2`
+      "type": 1                   // `1` for tag fix type
+    },
+    "operations": [               // Operations section (see below)
+      ...                         
+    ]
+  }
+}
+```
+
+#### Supported GeoJSON Operations
+
+A Tag Fix consists of one *independent* (or parent) operation which includes one or more embedded *dependent* (or child) operations.
+
+> Note: For ease of backward compatibility, the Tag Fix operations are taken from a subset of the old quick fix operations and work (and are structured) identically
+
+#### Independent Operations
+
+> Note: Any OSM ids referenced in an operation must be of the form of `elementType/numericId`, e.g. `node/123456789`
+
+**modifyElement**
+
+Updates an existing OSM element with a series of dependent operations on tags that will be applied in the order they appear. `data` should consist of an `id` and `operations` array with dependent operations to be performed.
+
+Example:
+```
+{
+  "operation": "modifyElement"
+  "data": {
+    "id": "way/12345678",
+    "operations": [{
+      "operation": "setTags",
+      "data": {
+        "building": "yes",
+      }
+    }]
+  }
+}
+```
+
+#### Dependent Operations
+
+**setTags**
+
+Sets the value of one or more tags on the enclosing OSM element. This operation will add the tag if it does not yet exist on the element, or update the value of an existing tag if it does exist. `data` should be an object with tag names as keys.
+
+> Unlike an OSM changeset, which often requires a complete snapshot of the element data to be provided, a tag fix is intended to capture only the actual changes required to complete the task
+
+Example:
+```
+{
+  "operation": "setTags",
+  "data": {
+    "name": "Walgreens",
+    "amenity": "pharmacy"
+  }
+}
+```
+
+**unsetTags**
+
+Removes one or more tags from the enclosing OSM element. This operation will
+delete the tag from the OSM element if it exists, or silently do nothing if it
+does not. `data` should be an array of tag names to remove.
+
+Example:
+```
+{
+  "operation": "unsetTags",
+  "data": ["sometag", "anothertag"]
+}
+```
