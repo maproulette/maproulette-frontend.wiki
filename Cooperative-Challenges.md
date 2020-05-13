@@ -6,7 +6,7 @@ Aside from the initial editing work being automatically loaded into the mapper's
 
 ### Creating Cooperative Challenges
 
-#### With the `mr-cli` utility
+#### With the `mr-cli` utility (recommended)
 The simplest way to create cooperative challenges is with the [mr-cli](https://www.npmjs.com/package/@maproulette/mr-cli) command-line utility, which can generate challenges from saved JOSM (.osm) or OSM Change (.osc) files. See the tool's documentation for details and examples of use.
 
 #### With GeoJSON
@@ -45,7 +45,7 @@ If your changes consist purely of tag fixes, an alternative *Tag Fix* (formerly 
 editors.
 
 
-#### With the `mr-cli` utility
+#### With the `mr-cli` utility (recommended)
 As with standard cooperative challenges, the easiest way to create a Tag Fix challenge is with the [mr-cli](https://www.npmjs.com/package/@maproulette/mr-cli) command-line utility. See the tool's documentation for details and examples of use.
 
 #### With GeoJSON
