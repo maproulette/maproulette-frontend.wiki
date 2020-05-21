@@ -38,7 +38,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 * [Keeping your Challenges fresh](https://github.com/osmlab/maproulette3/wiki/Rebuilding-(Updating)-Challenge-Task-Data)
 * 🆕 [Using simple forms in your Task instructions](https://github.com/osmlab/maproulette3/wiki/Task-Completion-Forms-Templates)
 * [Filtering the Task list by properties](https://github.com/osmlab/maproulette3/wiki/Challenge-Managers:-filtering-tasks-by-properties)
-
+* [Setting external Task identifiers](https://github.com/osmlab/maproulette3/wiki/Challenge-Managers:-setting-external-task-IDs-(e.g.-OSM-IDs)) 
 
 # Working as a Team
 
