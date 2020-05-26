@@ -61,3 +61,7 @@ The following set of properties results in a Way being rendered with a purple st
 
 
 [[images/simplestyled_way.png | width = 500px ]]
+
+## Video
+
+HOT has produced [a video](https://www.youtube.com/watch?v=gj8MRgiIV-I&t=1s) that goes into styling features in MapRoulette. Check it out!
