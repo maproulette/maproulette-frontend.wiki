@@ -1,6 +1,4 @@
-> Note: this page discusses an upcoming MapRoulette feature that may not yet be available on maproulette.org
-
-MapRoulette v3.6.2 will introduce a basic implementation of Teams that will make it possible to group together affiliated users, such as users in a local a mapping club or attendees at a mapathon. Anyone can start a new team and invite other users to join their team.
+MapRoulette v3.6.2 introduces a basic implementation of Teams that makes it possible to group together affiliated users, such as users in a local a mapping club or attendees at a mapathon. Anyone can start a new team and invite other users to join their team.
 
 Teams will likely be enhanced with various features over time, but in v3.6.2 the primary purpose is to make it easier to grant project permissions to groups of users. When permissions are granted to a Team, each member of the team will also be conferred those permissions for as long as they are members of the team.
 
