@@ -20,6 +20,4 @@ Multiple rules can be setup as a group for a given priority. Those rules are the
 > Note that if a task matches multiple priority groups, it will be assigned the *highest* matching priority. For example, if it matches both the high-priority and medium-priority rules, it will be assigned high priority
 
 ##### Matching Multiple Tag Values with a Single Rule
-> Note: this discusses an upcoming feature in MapRoulette v3.6.2 that may not yet be available on maproulette.org
-
 If you want to match a single tag against multiple possible values (such as `highway` equal to either `trunk` or `primary`), prior to MapRoulette v3.6.2 you would need to setup a separate rule for each value and then OR them together. That approach still works fine, but with v3.6.2 MapRoulette offers a shortcut whereby you can include multiple values separated by commas (e.g. `string` `highway` `equals` `trunk,primary`). When using "positive" operators like `equals` or `contains`, the comma-separated values will be OR'd together; when using "negative" operators like `doesn't equal` or `doesn't contain` they will be AND'd together.
