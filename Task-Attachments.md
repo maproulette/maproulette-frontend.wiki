@@ -97,7 +97,7 @@ A kind-specific `settings` object can be provided that controls the interaction 
 
 **referenceLayer**
 
-`layerLocked` (boolean) and `downloadPolicy` (string) can be provided to explicitly control how the layer is treated in JOSM (see the [JOSM docs](https://josm.openstreetmap.de/wiki/Help/RemoteControlCommands#import) for details. By default, all reference layers are locked with upload and download policies both set to "never", so usually no special settings are needed. The upload policy cannot be changed.
+`layerLocked` (boolean) and `downloadPolicy` (string) can be provided to explicitly control how the layer is treated in JOSM (see the [JOSM docs](https://josm.openstreetmap.de/wiki/Help/RemoteControlCommands#import) for details). By default, all reference layers are locked with upload and download policies both set to "never", so usually no special settings are needed. The upload policy cannot currently be changed.
 
 Example:
 ```
