@@ -32,10 +32,10 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 
 # Creating and Managing Challenges on MapRoulette
 
-* [Creating Quick Fix Challenges](https://github.com/osmlab/maproulette3/wiki/Creating-Quick-Fix-Challenges)
 * [Creating a Challenge](https://www.openstreetmap.org/user/mvexel/diary/46863) 📕
 * [Using Overpass queries to create Challenges](Using-Overpass-queries-to-create-Challenges) 🚜
 * [Keeping your Challenges fresh](https://github.com/osmlab/maproulette3/wiki/Rebuilding-(Updating)-Challenge-Task-Data)
+* [Creating Cooperative Challenges](https://github.com/osmlab/maproulette3/wiki/Cooperative-Challenges)
 * 🆕 [Using simple forms in your Task instructions](https://github.com/osmlab/maproulette3/wiki/Task-Completion-Forms-Templates)
 * [Filtering the Task list by properties](https://github.com/osmlab/maproulette3/wiki/Challenge-Managers:-filtering-tasks-by-properties)
 * [Setting external Task identifiers](https://github.com/osmlab/maproulette3/wiki/Challenge-Managers:-setting-external-task-IDs-(e.g.-OSM-IDs)) 
