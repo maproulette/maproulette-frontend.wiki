@@ -84,7 +84,7 @@ Updates an existing OSM element with a series of dependent operations on tags th
 Example:
 ```
 {
-  "operation": "modifyElement"
+  "operationType": "modifyElement",
   "data": {
     "id": "way/12345678",
     "operations": [{
