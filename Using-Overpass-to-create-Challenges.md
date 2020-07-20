@@ -22,8 +22,38 @@ After completing the Challenge wizard, your Tasks will reflect the result of the
 
 ![](https://user-images.githubusercontent.com/120452/87983923-606eca00-ca96-11ea-8ba4-c06bdf0ff1df.png)
 
-### Working with Overpass Turbo
+## Common Pitfalls
 
+### Define an area
 
+Overpass queries span the entire map, unless you [specify an area](https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL#By_area_.28area.29) to limit the query to. Queries that do not specify an area can generate huge results and take a long time to complete. Unless you really know what you are doing, please specify an area to limit your query to.
+
+### Don't Use Overpass Turbo Extensions
+
+Overpass Turbo lets you test Overpass queries, share them, and download results in a variety of formats. It also offers a wizard that helps you with common queries. We highly recommend using Overpass Turbo to test your queries before you use them in MapRoulette.
+
+Overpass Turbo uses a few language extensions that are not part of Overpass QL. MapRoulette does not understand these extensions, so you cannot use them in MapRoulette to generate tasks.
+
+The most common extension Overpass Turbo uses is `{{bbox}}`. This indicates the currently visible map extent. Overpass Turbo replaces this with the actual longitude / latitude bounds before sending the query to Overpass. If you want to use a query that contains `{{bbox}}`, you need to select Export > Query > Copy as raw query before pasting into MapRoulette
+
+### Beware of Recursions
+
+Overpass lets you use recursion (`>`) to select all nodes belonging to a way, or all nodes and ways belonging to a relation. If you use recursion in a query to create Tasks in MapRoulette, you will often get more results than you expected. This is because MapRoulette will interpret each separate node as a Task, as well as the Way itself. To avoid this, use `out geom`. So instead of...
+
+```
+way["highway"="path"](40.76,-111.90,40.81,-111.85);
+out body;
+>;
+out skel qt;
+```
+
+... do this:
+
+```
+way["highway"="path"](40.76,-111.90,40.81,-111.85);
+out geom;
+```
+
+## Timeouts
 
 ### Examples
