@@ -14,7 +14,15 @@ out meta;
 
 Explaining the full syntax of Overpass QL (the language this query is written in) is outside the scope of this article. Please look at the [language reference](https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL), [examples](https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_API_by_Example) and other Overpass related pages on the OSM wiki.
 
-### Try your query first
+You can plug this query right into MapRoulette when you create a Challenge:
+
+![](https://user-images.githubusercontent.com/120452/87983753-1f76b580-ca96-11ea-89d0-c6373a54031e.png)
+
+After completing the Challenge wizard, your Tasks will reflect the result of the Overpass Query:
+
+![](https://user-images.githubusercontent.com/120452/87983923-606eca00-ca96-11ea-8ba4-c06bdf0ff1df.png)
+
+### Working with Overpass Turbo
 
 
 
