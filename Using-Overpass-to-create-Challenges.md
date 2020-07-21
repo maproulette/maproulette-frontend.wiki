@@ -54,6 +54,13 @@ way["highway"="path"](40.76,-111.90,40.81,-111.85);
 out geom;
 ```
 
-## Timeouts
+### Timeouts
 
 Complex queries or queries that span a large area can take a long time to complete. MapRoulette uses a default query timeout of 180 seconds (3 minutes). This should be enough for most scenarios. If you really need MapRoulette to tell Overpass to wait longer, you can use [Overpass's native `[timeout]` setting](https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL#timeout:) to override this.
+
+### A word on `out meta`
+
+Strictly speaking, you don't need all OSM metadata to build the tasks. You can just use the `out` statement with no parameters which, according to the documentation, gives you "all information necessary to use the data". By using `out meta` you get "everything output by body for each OSM element, as well as the version, changeset id, timestamp, and the user data of the user that last touched".
+
+![](https://user-images.githubusercontent.com/120452/88001168-b8202c00-cabc-11ea-9d47-db983ce4d11b.png)
+*An OSM way imported as a Task using Overpass with full metadata*
