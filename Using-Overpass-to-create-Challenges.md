@@ -34,7 +34,7 @@ Overpass Turbo lets you test Overpass queries, share them, and download results 
 
 Overpass Turbo uses a few language extensions that are not part of Overpass QL. MapRoulette does not understand these extensions, so you cannot use them in MapRoulette to generate tasks.
 
-The most common extension Overpass Turbo uses is `{{bbox}}`. This indicates the currently visible map extent. Overpass Turbo replaces this with the actual longitude / latitude bounds before sending the query to Overpass. If you want to use a query that contains `{{bbox}}`, you need to select Export > Query > Copy as raw query before pasting into MapRoulette
+The most common extension Overpass Turbo uses is `{{bbox}}`. This indicates the currently visible map extent. Overpass Turbo replaces this with the actual longitude / latitude bounds before sending the query to Overpass. If you want to use a query that contains `{{bbox}}`, you need to select `Export` > `Query` > `Copy as standalone query` before pasting into MapRoulette.
 
 ### Beware of Recursions
 
