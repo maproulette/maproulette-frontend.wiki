@@ -1,10 +1,6 @@
-There are a couple of scenarios where using a single GeoJSON file to represent an entire Challenge may not be ideal:
+The preferred representation of GeoJSON for MapRoulette challenges is a streaming-friendly, [RFC 7464](https://tools.ietf.org/html/rfc7464)-compliant "line-by-line" format, wherein each task appears on its own line in the file, represented by a standalone [FeatureCollection](https://tools.ietf.org/html/rfc7946#section-3.3). Some MapRoulette features and capabilities are only available when the line-by-line format is used.
 
-* the structure of traditional GeoJSON files isn't conducive to streaming, resulting in files being pulled completely into memory during task creation and thus limiting the size of files that can be processed
-
-* the [GeoJSON spec](https://tools.ietf.org/html/rfc7946) does not allow FeatureCollections to be nested within other FeatureCollections, which means that it's not possible for a single task to contain multiple features with their own sets of properties to identify things like their OSM ids (you would have to use a GeometryCollection, and all the geometries in the collection share a single set of properties)
-
-For challenges containing more than a small number of tasks -- or where multiple Features per task or other advanced features are desired -- we recommend an alternative, [RFC 7464](https://tools.ietf.org/html/rfc7464) compliant line-by-line format instead. Each line in the file should represent a standalone [FeatureCollection](https://tools.ietf.org/html/rfc7946#section-3.3) JSON object that encapsulates a single task. During processing, only one line of the file need be pulled into memory and parsed at a time, making it possible to support very large files. And, since each task is represented by a FeatureCollection, it's possible to support multiple individual Features with their own properties (and thus OSM ids) within the task.
+With a line-by-line format, only one line of the file need be pulled into memory and parsed at a time, making it possible to support very large files. And, since each task is represented by a FeatureCollection, it's possible to support multiple individual Features with their own properties (and thus OSM ids and tags) within the task. Traditional GeoJSON files do not confer these advantages.
 
 As of MapRoulette v3.6.5, each line of the file should begin with a [RFC 7464](https://tools.ietf.org/html/rfc7464) record separator (RS) character (1E hex), represented in the JSON example below as `<RS>`.
 
