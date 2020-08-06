@@ -51,11 +51,11 @@ The following set of properties results in a Way being rendered with a purple st
 
 On the "Configure property-based behavior" step when creating/editing a challenge, you can choose to customize task property styles. 
 
-[[images/configure_custom_styles.png | width = 500px ]]
+[[images/configure_custom_styles.png | width = 544px ]]
 
 You'll be presented with the ability to specify one or more task styles that should be applied when a property filter/search matches on a task. In the screenshot below, roads with more than 2 lanes are being setup to be rendered as thick purple lines. You can setup multiple filters with their own styles to capture various scenarios. 
 
-[[images/custom_task_styling.png]]
+[[images/custom_task_styling.png | width = 1024px]]
 
 Note that if a task matches multiple filters -- or if the task also contains simplestyle GeoJSON properties (see above) -- all of the matching styles will be merged and applied.
 
