@@ -1,8 +1,14 @@
-> Note: Some features discussed on this page may not yet be available
+MapRoulette offers two different approaches to styling tasks:
 
-MapRoulette has long supported the ability to use a subset of the [simplestyle](https://github.com/mapbox/simplestyle-spec/blob/master/1.1.0/README.md) specification for customizing the appearance of features within a Task by including special feature properties in your task's GeoJSON. When version 3.5.5 is released, it will also be possible to setup styling rules in your challenge that style task features based on the values of other properties, such as OSM tags.
+1. A subset of the [simplestyle](https://github.com/mapbox/simplestyle-spec/blob/master/1.1.0/README.md) specification can be used to customize the appearance of features within a Task by including special feature properties in your task's GeoJSON
 
-The following simplestyle properties can be used:
+2. Styling rules can be setup in your challenge that style task features based on the values of task properties, such as OSM tags
+
+## Styling tasks directly with GeoJSON properties
+
+To style tasks via GeoJSON, simply include the simplestyle properties directly on your feature. This provides you with complete flexibility in determining which tasks are to be styled, and how.
+
+The following simplestyle properties can be used on task features:
 
 | Property         | Description                     | Supported Geometries
 |:-----------------|:--------------------------------|:-----------------------------------
@@ -21,28 +27,6 @@ Some notes and caveats:
 * fill colors can obscure OSM labels, so be careful about high fill-opacity values
 * use of colors used by OSM or MapRoulette to convey special meaning could confuse your mappers
 
-## Customizing task styling in a challenge
-
-> Note: this feature will only become available with v3.5.5
-
-On the final ("Extra") step when creating a challenge, you can choose to customize the task styling. 
-
-[[images/configure_custom_styles.png | width = 500px ]]
-
-You'll be presented with the ability to specify one or more task styles that should be applied when a property filter/search matches on a task. In the screenshot below, roads with more than 2 lanes are being setup to be rendered as thick purple lines. You can setup multiple filters with their own styles to capture various scenarios. 
-
-[[images/custom_task_styling.png]]
-
-Note that if a task matches multiple filters -- or if the task also contains simplestyle GeoJSON properties (see below) -- all of the matching styles will be merged and applied.
-
-When working on a challenge that has custom styles applied, it may be useful to add the new Feature Style Legend widget to your workspace to serve as a basic reminder of what the custom styles indicate.
-
-[[images/style_legend.png | width = 500px]]
-
-
-## Styling tasks directly with GeoJSON properties
-
-To style tasks via GeoJSON, simply include the simplestyle properties directly on your feature. This provides you with complete flexibility in determining which tasks are to be styled, and how.
 
 ### Example
 
@@ -61,6 +45,24 @@ The following set of properties results in a Way being rendered with a purple st
 
 
 [[images/simplestyled_way.png | width = 500px ]]
+
+
+## Customizing task styling during challenge setup
+
+On the "Configure property-based behavior" step when creating/editing a challenge, you can choose to customize task property styles. 
+
+[[images/configure_custom_styles.png | width = 500px ]]
+
+You'll be presented with the ability to specify one or more task styles that should be applied when a property filter/search matches on a task. In the screenshot below, roads with more than 2 lanes are being setup to be rendered as thick purple lines. You can setup multiple filters with their own styles to capture various scenarios. 
+
+[[images/custom_task_styling.png]]
+
+Note that if a task matches multiple filters -- or if the task also contains simplestyle GeoJSON properties (see above) -- all of the matching styles will be merged and applied.
+
+When working on a challenge that has custom styles applied, it may be useful to add the new Feature Style Legend widget to your workspace to serve as a basic reminder of what the custom styles indicate.
+
+[[images/style_legend.png | width = 500px]]
+
 
 ## Video
 
