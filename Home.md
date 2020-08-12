@@ -33,6 +33,7 @@ Topics below that are not links yet are not written yet :( Help is welcome! If y
 # Creating and Managing Challenges on MapRoulette
 
 * [Creating a Challenge](https://www.openstreetmap.org/user/mvexel/diary/46863) 📕
+* [Creating a challenge with GeoJSON data from an external source](https://archive.org/details/maproulette-create-a-challenge-geojson) (1h video) 
 * [Using Overpass queries to create Challenges](Using-Overpass-to-create-Challenges) 🚜
 * [Keeping your Challenges fresh](https://github.com/osmlab/maproulette3/wiki/Rebuilding-(Updating)-Challenge-Task-Data)
 * [Creating Cooperative Challenges](https://github.com/osmlab/maproulette3/wiki/Cooperative-Challenges)
