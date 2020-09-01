@@ -8,15 +8,19 @@ To add form fields, simply setup one or more of the following templates in your 
 
 #### Checkbox field:
 ```
-{{{checkbox "Your checkbox label" name="my_checkbox"}}}
+{{{checkbox "Your checkbox label" name="myCheckbox"}}}
 ```
-This will create a checkbox field named my_checkbox
+This will create a checkbox field named myCheckbox
+
+
+> Note that field labels can also include basic markdown, including traditional mustache tags (with the normal two curly braces) referencing task properties
+
 
 #### Select (multiple-choice) field:
 ```
-{{{select "Your select label" name="my_dropdown" values="foo,bar,baz"}}}
+{{{select "Your select label" name="myDropdown" values="foo,bar,baz"}}}
 ```
 Creates a select field named my_dropdown with three choices (foo or bar or baz) plus an empty choice
 
 
-> Note that field labels can also include basic markdown, including traditional mustache tags (with the normal two curly braces) referencing task properties
+> Note: the name you give to each field will be used as the column name in an exported CSV or property name in exported GeoJSON.
