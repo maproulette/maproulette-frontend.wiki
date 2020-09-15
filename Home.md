@@ -1,5 +1,7 @@
 Hello and Welcome to MapRoulette.
 
+# All of the documentation on these pages has now moved to [learn.maproulette.org](https://learn.maproulette.org).
+
 MapRoulette is a micro-task platform for OpenStreetMap. [MapRoulette.org](https://maproulette.org/) gives you small **Tasks** you can complete in under a minute to improve OpenStreetMap. Anyone can create groups of tasks, called **Challenges**, that the community can complete together. 
 
 Besides the website maproulette.org, there is also a full API that you can use to integrate MapRoulette with your own tools.
