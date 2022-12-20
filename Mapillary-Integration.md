@@ -18,11 +18,11 @@ Another feature that can help with targeted collection of imagery is the recentl
 
 We're mostly concerned with the MapRoulette side of things here, but there are a few possible improvements to Mapillary that would help with this workflow:
 
-1. Notifications
+1. #TODO add
 
 ## MapRoulette Challenge Creation
 
-The current Challenge paradigm on MapRoulette is that you start out with a known set of tasks that define the Challenge, and when all tasks are complete, the Challenge is done. (You can "refresh" a Challenge under certain conditions, but this is not common practice.) You can see in the diagram above that we're after something more continuous: the real world is always changing, the map is never "done". This should be reflected more centrally in the MapRoulette Challenge paradigm
+The current Challenge paradigm on MapRoulette is that you start out with a known set of tasks that define the Challenge, and when all tasks are complete, the Challenge is done. (You can "refresh" a Challenge under certain conditions, but this is not common practice.) You can see in the diagram above that we're after something more continuous: the real world is always changing, the map is never "done". This should be reflected more centrally in the MapRoulette Challenge paradigm. There's an open discussion ticket for this: https://github.com/maproulette/maproulette3/issues/1910
 
 
 
