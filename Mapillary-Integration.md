@@ -35,17 +35,17 @@ Adding some complexity but making for more reliably meaningful tasks would be to
 
 // TODO open a ticket for this
 
-### Bonus: continuous challenges
+## OSM Mapping Campaign
 
-The current Challenge paradigm on MapRoulette is that you start out with a known set of tasks that define the Challenge, and when all tasks are complete, the Challenge is done. (You can "refresh" a Challenge under certain conditions, but this is not common practice.) You can see in the diagram above that we're after something more continuous: the real world is always changing, the map is never "done". This should be reflected more centrally in the MapRoulette Challenge paradigm. 
+The mapping group or organization / company wanting to run the collection / mapping campaign would manage this outside of MapRoulette, pointing to the relevant Mapillary team page / MapRoulette challenge. It would be nice to have some kind of dashboard page to point contributors to, but I see that as something of a nice-to-have for a later stage / for someone else to implement as a separate project
 
-There's an open discussion ticket for this: https://github.com/maproulette/maproulette3/issues/1910
+## A Changing World
 
+The basic goal is to make it easy to create MapRoulette challenges based on Mapillary detections. You would create the challenge much like you would do normally. The contributors will work on the tasks until they're all done, then the project is over. They can follow up and do it again in a year, five years, or never.
 
+Or!
 
-Mapillary has a free vector tile API for retrieving the locations of images and detections, as well as API endpoints to retrieve metadata for all objects. 
-
-
+We take it a step further and introduce neverending challenges. There's an open discussion ticket for this: https://github.com/maproulette/maproulette3/issues/1910 Something I would love to explore, but let's not make it a prerequisite for getting this integration v1 done.
 
 ## Postscript
 
