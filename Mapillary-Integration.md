@@ -22,7 +22,24 @@ We're mostly concerned with the MapRoulette side of things here, but there are a
 
 ## MapRoulette Challenge Creation
 
-The current Challenge paradigm on MapRoulette is that you start out with a known set of tasks that define the Challenge, and when all tasks are complete, the Challenge is done. (You can "refresh" a Challenge under certain conditions, but this is not common practice.) You can see in the diagram above that we're after something more continuous: the real world is always changing, the map is never "done". This should be reflected more centrally in the MapRoulette Challenge paradigm. There's an open discussion ticket for this: https://github.com/maproulette/maproulette3/issues/1910
+Here's where the bulk of the work would happen. At a minimum, we need a way for challenge makers to identify a) an area of interest (see [here](https://github.com/maproulette/maproulette3/issues/1798) and [here](https://github.com/maproulette/maproulette3/issues/1797) for existing tickets relevant to this) and b) what Mapillary detections they are interested in and c) how fresh they want the detections to be. The challenge would then be created by retrieving the data from Mapillary, optionally checking against existing OSM data (see below) and creating the challenge. Again optionally, the challenge would periodically refresh to retrieve the latest detections from Mapillary (see also below). UX needs to be designed and built around this.
+
+### Bonus: Integrated editor
+Right now, MapRoulette users make a roundtrip to iD / Rapid / JOSM / Level0 to make the actual edits in OSM. Tasking Manager for example offers a built-in iD editor making that roundtrip un-neccerary. Having this in MapRoulette would make working on tasks a better experience overall, not just for Mapillary tasks.
+
+//TODO open a ticket for this
+
+### Bonus: check for existing OSM features
+
+Adding some complexity but making for more reliably meaningful tasks would be to build a step into the challenge creation process that would retrieve existing OSM data for the desired feature type and offer to discard any detection locations that are within a given distance from the Mapillary detection. 
+
+// TODO open a ticket for this
+
+### Bonus: continuous challenges
+
+The current Challenge paradigm on MapRoulette is that you start out with a known set of tasks that define the Challenge, and when all tasks are complete, the Challenge is done. (You can "refresh" a Challenge under certain conditions, but this is not common practice.) You can see in the diagram above that we're after something more continuous: the real world is always changing, the map is never "done". This should be reflected more centrally in the MapRoulette Challenge paradigm. 
+
+There's an open discussion ticket for this: https://github.com/maproulette/maproulette3/issues/1910
 
 
 
