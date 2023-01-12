@@ -1,12 +1,23 @@
+## What is Mapillary?
+
 Mapillary is a fantastic mapping resource with billions of street-level images and sign / feature detections that can be used for mapping in OSM. The screenshot shows where contributors have collected images while driving, riding a bike, or walking, and where Mapillary has automatically detected storefronts and related signage.
 
 ![image](https://user-images.githubusercontent.com/120452/208721470-9a462d4d-91ee-490c-9ec1-70188d181035.png)
 
-All this information is free to use for OSM contributors to improve the map. To aid with that, there are integrations with (Rap)iD and JOSM, the main editing tools for contributing to OSM. Those integrations are great for casual contributions. A deeper integration with MapRoulette would enable more directed use cases. For example, a local OSM chapter would like to start a mapping campaign to add all crosswalks in the city to OSM. They could start by acquiring fresh Mapillary imagery if needed. They would then create a MapRoulette Challenge by defining the area of interest and the feature type (crosswalks). MapRoulette would create the Challenge and mappers can "divide and conquer". Government agencies or companies who have an interest in OSM having a complete inventory of certain features could employ a similar workflow. Let's look at the steps in more detail.
+All this information is free to use for OSM contributors to improve the map. Popular OSM editing environments like (Rap)iD and JOSM can display Mapillary image locations as well as the locations of detected signs and features overlaid on the map for easy access:
+
+![image](https://user-images.githubusercontent.com/120452/211936865-ff0445d5-3969-4b8f-be4c-db4790949192.png)
+
+## The case for integrating with MapRoulette
+
+The editor overlays are great for casual editing. Integration with a task-based tool like MapRoulette would make more focused editing projects based on Mapillary detections possible. Let's look at a couple of examples:
+
+* A local transportation advocacy group would like to start a mapping campaign to add all crosswalks in the city to OSM. They could start by acquiring fresh Mapillary imagery if needed. They would then create a MapRoulette Challenge by defining the area of interest and the feature type (crosswalks). MapRoulette would create the Challenge and mappers can "divide and conquer". 
+* A tourism board would like OSM to have a complete and up to date map of shops in the downtown area for their maps and app. They work with a geospatial consultancy company to conflate open data sources with existing OSM data and collect fresh Mapillary imagery. They create a MapRoulette Challenge with all the businesses that are not in OSM yet showing fresh Mapillary imagery of the storefront so mappers can add, validate or correct the data in OSM.
+
+These use cases can be one-off but also continuous based on fresh imagery coming in on the Mapillary side! A continuous cycle:
 
 ![MapRoulette - Mapillary](https://user-images.githubusercontent.com/120452/208740139-17524b9b-d3f0-4d96-a878-c45c0dac179a.png)
-
-I'll start on the right.
 
 ## Mapillary Image Collection
 
@@ -15,10 +26,6 @@ Mapillary offers a few built-in tools to work together on image collection. You 
 ![mlyteam](https://user-images.githubusercontent.com/120452/208742038-605fe505-478b-422f-a83a-cc5917ff15b2.gif)
 
 Another feature that can help with targeted collection of imagery is the recently released Mapillary Missions. There is currently no option for end users to create missions, but this is something to keep an eye on nonetheless. It reminds me of the ["map cake" tools of yore](https://wiki.openstreetmap.org/wiki/Cake_diagram). 
-
-We're mostly concerned with the MapRoulette side of things here, but there are a few possible improvements to Mapillary that would help with this workflow:
-
-1. #TODO add
 
 ## MapRoulette Challenge Creation
 
