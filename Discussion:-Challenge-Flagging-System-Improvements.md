@@ -10,3 +10,8 @@ We have received a lot of feedback on the topic of accountability and responsibi
   3. OSM's messaging system
 
 ## Potential Improvements
+### Challenge authors account limitations
+If a Challenge author's Challenges are flagged, their MapRoulette account could be limited, for example: 
+- Lose the ability to create new Challenges
+- Any other Challenges of theirs are disabled or flagged
+- They need to get in touch with ...someone... to get their account in good standing again
