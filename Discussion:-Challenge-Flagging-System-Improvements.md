@@ -10,14 +10,21 @@ We have received a lot of feedback on the topic of accountability and responsibi
   3. OSM's messaging system
 
 ## Potential Improvements
-### Flagging UX improvements
+### Flagging / Challenge Page UX improvements
+
 Several things we could address separately or in parallel:
 - Make the communication / "chat" feature more visible
 - Have a public (or accessible to logged in users) account page for every MR user where all challenges and communication options, account status, mapping work, are consolidated
-- 
-Focus on lower hanging fruit pending MR redesign 
+- Rethink Flag icon - not obvious
+- Consider all possible "actions" on a challenge (Start, Favorite, Report, Clone, Overpass Query, View Leaderboard, Get In Touch) and see how they can be grouped / made more coherent
+
+**Focus on lower hanging fruit pending MR redesign **
+
 ### Challenge authors account limitations
+
 If a Challenge author's Challenges are flagged, their MapRoulette account could be limited, for example: 
 - Lose the ability to create new Challenges
 - Any other Challenges of theirs are disabled or flagged
 - They need to get in touch with ...someone... to get their account in good standing again
+
+
