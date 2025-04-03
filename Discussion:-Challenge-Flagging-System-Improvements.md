@@ -10,6 +10,12 @@ We have received a lot of feedback on the topic of accountability and responsibi
   3. OSM's messaging system
 
 ## Potential Improvements
+### Flagging UX improvements
+Several things we could address separately or in parallel:
+- Make the communication / "chat" feature more visible
+- Have a public (or accessible to logged in users) account page for every MR user where all challenges and communication options, account status, mapping work, are consolidated
+- 
+Focus on lower hanging fruit pending MR redesign 
 ### Challenge authors account limitations
 If a Challenge author's Challenges are flagged, their MapRoulette account could be limited, for example: 
 - Lose the ability to create new Challenges
