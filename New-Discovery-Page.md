@@ -1,4 +1,4 @@
-Brief:
+## Brief
 
 The task is to create a Challenge discovery page that may replace the current Challenges page.
 
