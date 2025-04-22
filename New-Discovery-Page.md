@@ -9,6 +9,11 @@ The task is to create a Challenge discovery page that may replace the current Ch
 
 Part of this task is to come up with a good way to define "popularity" based on number of tasks solved recently, number of unique mappers involved, percentage of tasks solved, completion speed.. Be creative.
 
+## Questions / Considerations
+
+- How do we incorporate "Near Me" when the map is de-emphasized?
+- Can we take this redesign as an opportunity to build a stronger link between mapping and reviewing?
+
 ## Inspiration
 
 ### HOT Tasking Manager
