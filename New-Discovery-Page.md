@@ -9,8 +9,12 @@ The task is to create a Challenge discovery page that may replace the current Ch
 
 Part of this task is to come up with a good way to define "popularity" based on number of tasks solved recently, number of unique mappers involved, percentage of tasks solved, completion speed.. Be creative.
 
-HOT Tasking Manager
+## Inspiration
+
+### HOT Tasking Manager
+
 <img width="1630" alt="image" src="https://github.com/user-attachments/assets/5e55bfe8-00fd-4225-8469-33871e0f932b" />
 
-MapComplete
+### MapComplete
+
 <img width="1628" alt="image" src="https://github.com/user-attachments/assets/3e038545-0272-4971-aec9-9bea2048cfb4" />
