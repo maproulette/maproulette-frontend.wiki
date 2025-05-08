@@ -1,3 +1,5 @@
+This was #1910 
+
 MapRoulette Challenges are currently designed to be created as a known, finite set of tasks. When all tasks are dealt with, the Challenge is complete.
 
 This is great for some use cases, but the world around us is continually changing and the map is never done.
