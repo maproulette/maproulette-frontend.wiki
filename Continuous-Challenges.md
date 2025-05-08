@@ -1,4 +1,4 @@
-This was #1910 
+This was previously a [ticket](https://github.com/maproulette/maproulette3/issues/1910)
 
 MapRoulette Challenges are currently designed to be created as a known, finite set of tasks. When all tasks are dealt with, the Challenge is complete.
 
