@@ -1,17 +1,40 @@
 # MapRoulette 4 Design Goals
 
+**draft**
+
 ## Why does MapRoulette exist?
 OpenStreetMap, being a crowdsourced map project, requires constant maintenance: map data becomes out of date, mappers make mistakes, mapping conventions are refined over time. While there are tools that allow anyone to inspect the quality of the map data through a variety of lenses, the mapping community also needs a tool that exposes mapping defects as actionable tasks for the crowd to resolve in a organized, systemic manner.
 
-Because no such tool existed at the time, we created MapRoulette in 2012. 
+Because no such tool existed at the time, I [created MapRoulette in 2012](https://web.archive.org/web/20120910185336/https://oegeo.wordpress.com/2012/08/29/remapathon/). ([Mailing list announcement](https://lists.openstreetmap.org/pipermail/talk-us/2012-September/008993.html).)
 
-Even though other tools with similar purpose exist today, MapRoulette remains unique in offering a "merketplace" of mapping tasks that empowers everyone in OSM to be both a consumer and a producer of tasks.
+Even though other tools with similar purpose exist today, MapRoulette remains unique in its purpose, which is **to give volunteer OSM mappers of all abilities small but meaningful mapping tasks that are created by their peers**.
 
-## DRAFT - For discussion
+Before we go any further into goals for the future, it is crucially important to remember this purpose and set a strict baseline of core features that serve MapRoulette's purpose. Nothing can be subtracted, and anything we add needs to serve this core feature set.
 
-Since its inception, MapRoulette has been a self-contained application with a mission to bring meaningful mapping tasks to the OpenStreetMap volunteer mapping community. We will not stray from this mission, but we will expand on it.
+
+Before we dive into design goals for the next stage of MapRoulette, it is important to set a strict baseline: what defines the MapRoulette at its core.
+
+## The MapRoulette Core Feature Set
+
+### Finding interesting work to do
+
+
+### Solving a task
+The beating heart of the MapRoulette application is the **task page**. This is where mappers get all the information and tools they need to complete a task:
+- Clear, concise task instructions
+- A map showing the location of the task and any relevant OSM features
+- Completion buttons
+
+
+
+Localization
+
+
 
 ## MapRoulette As A Platform
+
+Since its inception, MapRoulette has been a self-contained application with a mission to bring meaningful mapping tasks to the OpenStreetMap volunteer mapping community. We will not stray from this mission, but we will expand on it to meet the needs of a much richer ecosystem of interconnected OSM tools. 
+
 
 We will define MapRoulette as a platform rather than (just) an application.
 
