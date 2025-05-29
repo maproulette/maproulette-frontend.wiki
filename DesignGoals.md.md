@@ -39,9 +39,10 @@ MapRoulette wants to support individual mappers as well as communities. Communit
 
 ## Non-functional
 MapRoulette is maintained and developed by a small team. Sometimes there will be paid help, other times there won't. It is imperative that we design the MapRoulette architecture in such a way that we can manage the application with these constraints. That means:
-- Choose widely adopted and well documented components and frameworks
-- Ensure that new contributors can get up to speed quickly
-- 
+- We choose [Boring Technology](https://mcfunley.com/choose-boring-technology), key quote: *"consider how you would solve your immediate problem without adding anything new"*
+- We create an inviting developer experience through architectural choices and human connection
+- We create the conditions to be able to outlive any current contributors
+- We avoid platform / systems vendor lock-in
 
 ## Out of Scope
 A number of features currently available in MapRoulette would not meet the criteria for inclusion:
