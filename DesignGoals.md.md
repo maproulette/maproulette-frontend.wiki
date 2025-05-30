@@ -16,9 +16,9 @@ Before we dive into design goals for the next stage of MapRoulette, it is import
 ## The MapRoulette Core Feature Set
 
 ### Discovery
-MapRoulette wants to cater to mappers of all countries, abilities and interests, and the diversity and volume of tasks represents this. It is imperative that a mapper can quickly discover tasks that meets their interests and skill level. This implies the MapRoulette website must have
-- Relevant, fast, additive task filters to narrow down the task list by topic or geography
-- Free text search
+MapRoulette wants to cater to mappers of all countries, abilities and interests, and the diversity and volume of tasks represents this. It is imperative that a mapper can quickly discover tasks that meets their interests and skill level. This implies the MapRoulette website must have:
+- Relevant, fast, additive task filters to narrow down the task list by topic, skill level and geography
+- Natural language text search 
 - Persistent search / filter results
 - A friendly & effective onboarding funnel 
 
@@ -38,6 +38,7 @@ MapRoulette is a democratic platform; everyone can help make OSM better by solvi
 - A Staging environment to test and dry-run task ideas
 
 ### Platform
+Beyond the web application, MapRoulette is a exchange platform for tasks. In that sense, tasks can be understood more widely as *actionable map quality signals*. Those signals will become tasks in MapRoulette.org, but can also be used individually and in aggregated form in other OSM editing tools, external QA dashboards, even external / proprietary tasking orchestration / management tools. Conversely, external applications can use the MapRoulette platform to post signals using the API. 
 
 ### Community
 MapRoulette wants to support individual mappers as well as communities. Communities can consist of local mapping groups, school classes, groups supporting a cause, to give a few examples. We want to be cognizant of existing tools and channels through which mappers can communicate and form groups. We will aim not to duplicate functionality that exists elsewhere. We will only build features for the MapRoulette website that directly support communities collaborating on tasks:
