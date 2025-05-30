@@ -16,22 +16,32 @@ Before we dive into design goals for the next stage of MapRoulette, it is import
 ## The MapRoulette Core Feature Set
 
 ### Discovery
-MapRoulette wants to cater to mappers of all countries, abilities and interests, and the diversity and volume of tasks represents this. It is imperative that a mapper can quickly discover tasks that meets their interests and skill level.
+MapRoulette wants to cater to mappers of all countries, abilities and interests, and the diversity and volume of tasks represents this. It is imperative that a mapper can quickly discover tasks that meets their interests and skill level. This implies the MapRoulette website must have
+- Relevant, fast, additive task filters to narrow down the task list by topic or geography
+- Free text search
+- Persistent search / filter results
+- A friendly & effective onboarding funnel 
 
 ### Solving tasks
-The beating heart of the MapRoulette application is the **task page**. This is where mappers get all the information and tools they need to complete a task:
+Small, Meaningful tasks are the beating heart of MapRoulette. Mappers have solved millions of them in the past 
 - Clear, concise task instructions
 - Editing tools relevant to the task at hand
 - A way to tell MapRoulette what action was taken
 - A way to get in touch with the creator of the task
 
 ### Creating Tasks
-MapRoulette wants to be a plat
+MapRoulette is a democratic platform; everyone can help make OSM better by solving tasks but also by creating tasks for the community to solve. This is what sets MapRoulette apart from other task-oriented tools, but with the power to create tasks comes great responsibility. Poorly designed tasks can confuse mappers. lead to bad edits and erode trust in MapRoulette. It is imperative that MapRoulette creates the conditions for mappers to create high quality tasks. We need to provide:
+- Great onboarding for new task creators
+- Technical safety barriers
+- Active feedback for creators
+- Opportunity for mappers to give feedback
+- A Staging environment to test and dry-run task ideas
 
 ### Platform
 
-### Collaboration
-MapRoulette wants to support individual mappers as well as communities. Communities can consist of local mapping groups, school classes, groups supporting a cause, to give a few examples. We want to be cognizant of existing tools and channels through which mappers can communicate and form groups. We will aim not to duplicate functionality that exists elsewhere.
+### Community
+MapRoulette wants to support individual mappers as well as communities. Communities can consist of local mapping groups, school classes, groups supporting a cause, to give a few examples. We want to be cognizant of existing tools and channels through which mappers can communicate and form groups. We will aim not to duplicate functionality that exists elsewhere. We will only build features for the MapRoulette website that directly support communities collaborating on tasks:
+- 
 
 ### Localization
 
