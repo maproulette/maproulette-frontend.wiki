@@ -23,11 +23,11 @@ MapRoulette wants to cater to mappers of all countries, abilities and interests,
 - A friendly & effective onboarding funnel 
 
 ### Solving tasks
-Small, Meaningful tasks are the beating heart of MapRoulette. Mappers have solved millions of them in the past 
+Small, Meaningful tasks are the beating heart of MapRoulette. Mappers have solved millions of them in the past using a straightforward flow: inspect task, edit OSM, confirm, repeat. It is imperative that we retain the simplicity of this highly effective design. Anything that stands in the way of the mapper making progress understanding and solving a task is to be avoided:
+- A visual layout that guides the mapper towards completing the task
 - Clear, concise task instructions
 - Editing tools relevant to the task at hand
-- A way to tell MapRoulette what action was taken
-- A way to get in touch with the creator of the task
+- Optional advanced inspection and contextual tools for advanced mappers
 
 ### Creating Tasks
 MapRoulette is a democratic platform; everyone can help make OSM better by solving tasks but also by creating tasks for the community to solve. This is what sets MapRoulette apart from other task-oriented tools, but with the power to create tasks comes great responsibility. Poorly designed tasks can confuse mappers. lead to bad edits and erode trust in MapRoulette. It is imperative that MapRoulette creates the conditions for mappers to create high quality tasks. We need to provide:
@@ -41,12 +41,13 @@ MapRoulette is a democratic platform; everyone can help make OSM better by solvi
 Beyond the web application, MapRoulette is a exchange platform for tasks. In that sense, tasks can be understood more widely as *actionable map quality signals*. Those signals will become tasks in MapRoulette.org, but can also be used individually and in aggregated form in other OSM editing tools, external QA dashboards, even external / proprietary tasking orchestration / management tools. Conversely, external applications can use the MapRoulette platform to post signals using the API. 
 
 ### Community
-MapRoulette wants to support individual mappers as well as communities. Communities can consist of local mapping groups, school classes, groups supporting a cause, to give a few examples. We want to be cognizant of existing tools and channels through which mappers can communicate and form groups. We will aim not to duplicate functionality that exists elsewhere. We will only build features for the MapRoulette website that directly support communities collaborating on tasks:
-- 
-
-### Localization
+MapRoulette wants to support individual mappers as well as global communities. Communities can consist of volunteer mapping groups, school classes, groups supporting a cause, to give a few examples. We are cognizant of existing tools and channels through which mappers can communicate and form groups. We will aim not to duplicate functionality that exists elsewhere. We will only build features that directly support global communities and collaboration and provide integration points with existing tools where appropriate. For example, we will not implement a live chat or internal messaging, because third party platforms exist that global OSM communities already use. That said,  important enabling features for global communities are
+- Crowdsourced Localization
+- Social sharing and invitation
+- Projects and appropriate user levels (admin, manager)
 
 ### Help
+MapRoulette wants to provide a 'first contact' surface for aspiring OSM mappers. This ambition carries with it a heavy responsibility to educate and guide mappers not only in their first steps in MapRoulette, but in mapping in general as well. We want to use the best available onboarding tools and documentation out there, for example the iD editor walkthrough, and supplement it with beginner-friendly documentation and inline help. 
 
 ## Non-functional
 MapRoulette is maintained and developed by a small team. Sometimes there will be paid help, other times there won't. It is imperative that we design the MapRoulette architecture in such a way that we can manage the application with these constraints. That means:
