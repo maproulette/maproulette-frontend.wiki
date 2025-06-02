@@ -58,7 +58,7 @@ MapRoulette is maintained and developed by a small team. Sometimes there will be
 - We create an inviting developer experience through architectural choices and human connection
 - We create the conditions to be able to outlive any current contributors
 - We avoid platform / systems vendor lock-in
-#### Trust
+### Trust
 First-party editing tools, those maintained by the OSM Foundation,  have the highest level of **trust** from the community. Some third party tools have gained a similar level of trust: Overpass, StreetComplete, and Pascal Neis' tools, to give a few examples. That trust is hard-won—and easily squandered. MapRoulette has gained a fair amount of trust, judged by its continued active use in many communities and the community contributions the project receives. To keep and continue earning that trust, we must make sure that 
 - We take every effort to minimize bad edits caused by MR tasks
   - This has functional components as covered earlier (UX design, help, documentation) as well as non-functional ones (communication, advocacy)
