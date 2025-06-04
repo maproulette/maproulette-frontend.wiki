@@ -67,7 +67,7 @@ First-party editing tools, those maintained by the OSM Foundation,  have the hig
   - This has functional components as covered earlier (UX design, help, documentation) as well as non-functional ones (communication, advocacy)
 
 
-## Out of Scope
+## Potentially Out of Scope
 Considering this core feature set, a number of features currently available in MapRoulette may potentially be out of scope. This does not mean that we won't consider keeping them, but we will have to make deliberate choices to ensure we can effectively support the application in the longer term.
 - Leaderboards
 - Peer Review
