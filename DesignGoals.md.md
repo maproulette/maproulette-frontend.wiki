@@ -37,10 +37,11 @@ MapRoulette is a democratic platform; everyone can help make OSM better by solvi
 - Opportunity for mappers to give feedback
 - A Staging environment to test and dry-run task ideas
 
-### Platform
-Beyond the web application, MapRoulette is a exchange platform for tasks. In that sense, tasks can be understood more widely as *actionable map quality signals*. Those signals will become tasks in MapRoulette.org, but can also be used individually and in aggregated form in other OSM editing tools, external QA dashboards, even external / proprietary tasking orchestration / management tools. Conversely, external applications can use the MapRoulette platform to post signals using the API. So MapRoulette must have:
-- An API that lets users interact with the data in a full CRUD manner
-- 
+### Interoperability
+MapRoulette has always had an open API that lets external applications interact with the data underlying the MapRoulette application with few restrictions. We designed it that way to encourage developers to use MapRoulette to display MapRoulette tasks in other applications. The Rapid editor, OSMAnd and JOSM are examples of applications that make use of this capability to enrich their applications with MapRoulette tasks their users can view and interact with. We see API use expand to include different types of usage, such as analytics or external editing orchestration tools that organizations may already have. Important enabling work includes:
+- Excellent API documentation
+- Review of existing SDKs (Java, Python) and supporting community efforts to maintain / expand
+- Support developers looking to implement integrations to the best of our ability
 
 ### Community
 MapRoulette wants to support individual mappers as well as global communities. Communities can consist of volunteer mapping groups, school classes, groups supporting a cause, to give a few examples. We are cognizant of existing tools and channels through which mappers can communicate and form groups. We will aim not to duplicate functionality that exists elsewhere. We will only build features that directly support global communities and collaboration and provide integration points with existing tools where appropriate. For example, we will not implement a live chat or internal messaging, because third party platforms exist that global OSM communities already use. That said,  important enabling features for global communities are
@@ -52,12 +53,14 @@ MapRoulette wants to support individual mappers as well as global communities. C
 MapRoulette wants to provide a 'first contact' surface for aspiring OSM mappers. This ambition carries with it a heavy responsibility to educate and guide mappers not only in their first steps in MapRoulette, but in mapping in general as well. We want to use the best available onboarding tools and documentation out there, for example the iD editor walkthrough, and supplement it with beginner-friendly documentation and inline help. 
 
 ## Non-functional
+
 ### Sustainability
 MapRoulette is maintained and developed by a small team. Sometimes there will be paid help, other times there won't. It is imperative that we design the MapRoulette architecture in such a way that we can manage the application with these constraints. That means:
 - We choose [Boring Technology](https://mcfunley.com/choose-boring-technology), key quote: *"consider how you would solve your immediate problem without adding anything new"*
 - We create an inviting developer experience through architectural choices and human connection
 - We create the conditions to be able to outlive any current contributors
 - We avoid platform / systems vendor lock-in
+
 ### Trust
 First-party editing tools, those maintained by the OSM Foundation,  have the highest level of **trust** from the community. Some third party tools have gained a similar level of trust: Overpass, StreetComplete, and Pascal Neis' tools, to give a few examples. That trust is hard-won—and easily squandered. MapRoulette has gained a fair amount of trust, judged by its continued active use in many communities and the community contributions the project receives. To keep and continue earning that trust, we must make sure that 
 - We take every effort to minimize bad edits caused by MR tasks
@@ -65,7 +68,7 @@ First-party editing tools, those maintained by the OSM Foundation,  have the hig
 
 
 ## Out of Scope
-A number of features currently available in MapRoulette may potentially be out of scope for the next major version of MapRoulette:
+Considering this core feature set, a number of features currently available in MapRoulette may potentially be out of scope. This does not mean that we won't consider keeping them, but we will have to make deliberate choices to ensure we can effectively support the application in the longer term.
 - Leaderboards
 - Peer Review
 - Internal Messaging
